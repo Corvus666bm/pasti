@@ -434,6 +434,78 @@
    "settimane": [
     "2026-11-30"
    ]
+  },
+  "currylenticchiespinaci": {
+   "nome": "Curry di lenticchie rosse e spinaci",
+   "tipo": "vegano",
+   "tempo": "30 min",
+   "porzioni": "2 porzioni",
+   "portabile": false,
+   "ingredienti": [
+    "125 g di lenticchie rosse",
+    "1 lattina di pomodori pelati",
+    "100 g di spinacino fresco (quello che avete in casa; in alternativa 100 g di spinaci surgelati)",
+    "½ cipolla, 1 spicchio d'aglio",
+    "1 cucchiaino di curry in polvere",
+    "400 ml d'acqua",
+    "150 g di riso basmati",
+    "Olio, sale, limone"
+   ],
+   "passi": [
+    "Taglia la cipolla a pezzettini piccoli (circa mezzo centimetro) e trita lo spicchio d'aglio sbucciato. Metti le lenticchie in un colino e sciacquale sotto l'acqua corrente finché l'acqua esce chiara.",
+    "In una pentola media metti 2 cucchiai d'olio a fuoco medio e cuoci cipolla e aglio per 5 minuti, mescolando con un cucchiaio di legno: devono diventare morbidi e trasparenti, senza scurirsi. Se iniziano a dorare troppo, abbassa il fuoco e aggiungi un cucchiaio d'acqua.",
+    "Aggiungi il cucchiaino di curry e mescola per 1 minuto a fuoco medio: deve profumare, non bruciare.",
+    "Aggiungi le lenticchie, i pelati (schiacciali nella pentola con il dorso del cucchiaio), 400 ml d'acqua e un cucchiaino raso di sale. Mescola bene e alza a fuoco alto finché inizia a bollire.",
+    "Appena bolle, abbassa a fuoco basso e cuoci 18-20 minuti senza coperchio, mescolando ogni 2-3 minuti perché le lenticchie tendono ad attaccarsi al fondo. Sono pronte quando si sfaldano e il curry è denso come una crema: se si asciuga troppo e attacca, aggiungi mezzo bicchiere d'acqua; se è ancora acquoso, lascialo qualche minuto in più.",
+    "Intanto prepara il riso: in un'altra pentola porta a bollore circa 1,5 litri d'acqua, aggiungi un cucchiaino di sale e cuoci il riso per il tempo scritto sulla confezione (di solito 10-12 minuti). Scolalo con il colino.",
+    "Lava lo spinacino e, negli ultimi 2 minuti di cottura del curry, mettilo nella pentola e mescola: si affloscia in pochi secondi. (Se usi gli spinaci surgelati, mettili 5 minuti prima della fine.)",
+    "Spegni, assaggia e aggiungi un pizzico di sale se serve e qualche goccia di limone. Servi il curry sopra il riso."
+   ],
+   "forma": "ciotola",
+   "colori": [
+    "#e8a53a",
+    "#f6e7c8",
+    "#3f7d3a",
+    "#d9772a"
+   ],
+   "settimane": [
+    "2026-11-30"
+   ]
+  },
+  "tegliaverdure": {
+   "nome": "Teglia di patate e verdure al pomodoro con mozzarella",
+   "tipo": "vegetariano",
+   "tempo": "40 min",
+   "porzioni": "2 porzioni",
+   "portabile": false,
+   "ingredienti": [
+    "400 g di patate",
+    "1 zucchina",
+    "½ melanzana",
+    "300 g di passata di pomodoro",
+    "2 mozzarelle",
+    "Origano, olio, sale"
+   ],
+   "passi": [
+    "Accendi il forno a 200 °C, modalità statica, e lascialo scaldare mentre tagli le verdure.",
+    "Sbuccia le patate e tagliale a fette sottili, circa 3 mm (più sono sottili, prima cuociono). Lava zucchina e melanzana, togli le estremità e tagliale a rondelle di circa 5 mm.",
+    "In una ciotola condisci la passata con 1 cucchiaio d'olio, un pizzico di sale e mezzo cucchiaino di origano.",
+    "Prendi una teglia da forno (circa 30 × 20 cm) e ungila con 1 cucchiaio d'olio. Stendi sul fondo 3 cucchiai di passata, poi le fette di patata sovrapposte di poco, poi zucchine e melanzana. Versa sopra il resto della passata distribuendola con il dorso del cucchiaio, aggiungi un pizzico di sale e un filo d'olio.",
+    "Copri la teglia con un foglio di carta alluminio (così le verdure cuociono al vapore e non si seccano) e inforna nel ripiano centrale per 20 minuti.",
+    "Intanto taglia le mozzarelle a cubetti e mettile in un colino, così perdono il latte e non annacquano la teglia.",
+    "Togli l'alluminio (attenzione al vapore caldo) e controlla le patate con una forchetta: devono entrare quasi senza fatica. Se sono ancora dure, rimetti in forno 5 minuti.",
+    "Distribuisci la mozzarella sopra e cuoci altri 8-10 minuti senza alluminio, finché è fusa e i bordi sono dorati. Lascia riposare 5 minuti prima di servire, così si taglia meglio."
+   ],
+   "forma": "pizza",
+   "colori": [
+    "#d94f30",
+    "#f4e9d8",
+    "#7fb347",
+    "#6a3d6e"
+   ],
+   "settimane": [
+    "2026-11-30"
+   ]
   }
  }
 }

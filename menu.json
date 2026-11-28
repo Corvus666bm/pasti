@@ -1,7 +1,7 @@
 {
  "titolo": "30 novembre – 6 dicembre",
  "inizio": "2026-11-30",
- "nota": "Un solo pranzo a doppia dose: la pasta e ceci di lunedì. L'altra metà la mangiate martedì a pranzo oppure lunedì sera. Tutte le altre ricette sono per 2 porzioni.",
+ "nota": "Aggiornato il 29 novembre: la pasta per pizza non c'è, quindi venerdì sera teglia di patate e verdure con mozzarella; senza bevanda al cocco il curry di martedì diventa curry di lenticchie e spinaci (con lo spinacino di casa) e la vellutata di domenica si fa col brodo; pasta e ceci con le penne, burger con il pane in cassetta, anacardi al posto delle mandorle.\nUn solo pranzo a doppia dose: la pasta e ceci di lunedì. L'altra metà la mangiate martedì a pranzo oppure lunedì sera. Tutte le altre ricette sono per 2 porzioni.",
  "offerte": [],
  "giorni": [
   {
@@ -21,7 +21,7 @@
     "nota": "Avanzi di lunedì"
    },
    "cena": {
-    "id": "curry"
+    "id": "currylenticchiespinaci"
    }
   },
   {
@@ -49,7 +49,7 @@
     "id": "insalatariso"
    },
    "cena": {
-    "id": "pizza"
+    "id": "tegliaverdure"
    }
   },
   {
@@ -75,7 +75,7 @@
   "burger": {
    "ingredienti": [
     "2 confezioni di burger vegetali (4 burger)",
-    "4 panini per hamburger",
+    "8 fette di pane in cassetta (quello che avete in casa, al posto dei panini per hamburger)",
     "800 g di patate",
     "Pomodorini e insalata",
     "Olio, sale, paprika"
@@ -87,8 +87,8 @@
     "Mettile in una teglia coperta con carta forno, aggiungi 2 cucchiai d'olio, sale e 1 cucchiaino di paprika e mescolale con le mani, così si condiscono bene. Allargale in un solo strato, senza sovrapporle.",
     "Inforna per 30–35 minuti. A metà tempo girale con una paletta. Sono pronte quando sono dorate fuori e una forchetta entra facilmente.",
     "Negli ultimi 10 minuti scalda una padella antiaderente a fuoco medio con 1 cucchiaio d'olio e cuoci i burger 4–5 minuti per lato (controlla comunque i tempi sulla confezione), finché sono ben dorati.",
-    "Taglia i panini a metà e scaldali 2 minuti in forno o nella padella dei burger, dalla parte del taglio.",
-    "Componi: panino, insalata, burger, pomodorini a fette. Servi con le patate. Scegli burger senza formaggio: controlla l'etichetta."
+    "Tosta 8 fette di pane in cassetta in una padella antiaderente asciutta a fuoco medio, 1-2 minuti per lato, finché sono dorate e croccanti (oppure nel tostapane). Se preferisci, puoi anche mangiare i burger nel piatto senza pane.",
+    "Componi: una fetta di pane, insalata, burger, pomodorini a fette e l'altra fetta di pane. Servi con le patate. Scegli burger senza formaggio: controlla l'etichetta."
    ],
    "portabile": false,
    "porzioni": "2 porzioni",
@@ -129,39 +129,6 @@
     "#6b1f14",
     "#f2c230",
     "#e2683a"
-   ]
-  },
-  "curry": {
-   "ingredienti": [
-    "125 g di lenticchie rosse",
-    "300 ml di bevanda al cocco (da un brick da 1 litro)",
-    "1 lattina di pomodori pelati",
-    "100 g di spinaci surgelati",
-    "½ cipolla, 1 spicchio d'aglio",
-    "1 cucchiaino di curry in polvere",
-    "150 g di riso basmati",
-    "Olio, sale, limone"
-   ],
-   "nome": "Curry di lenticchie rosse e cocco",
-   "passi": [
-    "Trita la cipolla e lo spicchio d'aglio. Metti le lenticchie in un colino e sciacquale sotto l'acqua corrente finché l'acqua esce chiara.",
-    "In una pentola media metti 2 cucchiai d'olio a fuoco medio e cuoci cipolla e aglio per 5 minuti, mescolando: devono ammorbidirsi senza scurirsi.",
-    "Aggiungi il curry e mescola per 1 minuto.",
-    "Aggiungi lenticchie, pelati schiacciati con il cucchiaio, 300 ml di bevanda al cocco (non serve aggiungere acqua). Mescola.",
-    "Quando inizia a bollire, abbassa a fuoco basso e cuoci 18 minuti senza coperchio, mescolando spesso perché le lenticchie tendono ad attaccarsi. Sono pronte quando si sfaldano e il curry è denso; la bevanda al cocco è piuttosto liquida, quindi se resta troppo brodoso lascialo cuocere qualche minuto in più senza coperchio; se invece si asciuga troppo, aggiungi un po' d'acqua.",
-    "Negli ultimi 5 minuti aggiungi gli spinaci surgelati direttamente nella pentola. Sala e aggiungi qualche goccia di limone.",
-    "Intanto cuoci il riso in una pentola d'acqua salata che bolle, per il tempo della confezione, e scolalo. Servi il curry sopra il riso."
-   ],
-   "portabile": false,
-   "porzioni": "2 porzioni",
-   "tempo": "30 min",
-   "tipo": "vegano",
-   "forma": "ciotola",
-   "colori": [
-    "#e8a53a",
-    "#f6e7c8",
-    "#3f7d3a",
-    "#d9772a"
    ]
   },
   "farro": {
@@ -227,7 +194,7 @@
   "pastaceci": {
    "ingredienti": [
     "2 lattine di ceci",
-    "300 g di ditalini",
+    "300 g di penne (al posto dei ditalini, che non sono stati comprati)",
     "200 g di passata di pomodoro",
     "1 carota",
     "½ cipolla",
@@ -240,7 +207,7 @@
     "In una pentola capiente metti 3 cucchiai d'olio a fuoco medio e cuoci le verdure tritate per 5 minuti, mescolando: devono ammorbidirsi, non dorarsi.",
     "Aggiungi i ceci scolati e sciacquati, la passata, un pizzico di rosmarino, 1 litro d'acqua e un cucchiaino di sale. Quando bolle, abbassa a fuoco medio-basso e cuoci 10 minuti.",
     "Prendi con un mestolo circa un terzo dei ceci con un po' del loro brodo, frullali con il frullatore a immersione in un bicchiere alto e rimettili in pentola: così diventa cremosa.",
-    "Riporta a bollore e butta la pasta direttamente nella pentola. Cuocila per il tempo della confezione, mescolando spesso perché tende ad attaccare. Se diventa troppo densa, aggiungi un mestolo d'acqua calda.",
+    "Spezza le penne in 2-3 pezzi con le mani dentro un sacchetto o un canovaccio, così diventano corte come i ditalini. Riporta la pentola a bollore a fuoco medio e butta la pasta direttamente dentro. Cuocila per il tempo della confezione (di solito 10-11 minuti), mescolando spesso con il cucchiaio di legno perché tende ad attaccare al fondo. Se diventa troppo densa, aggiungi un mestolo d'acqua calda.",
     "Spegni, assaggia, regola di sale e lascia riposare 5 minuti. Servi con un filo d'olio a crudo.",
     "Metà va mangiata subito; l'altra metà mettila in frigo appena tiepida. Per scaldarla aggiungi un goccio d'acqua e scaldala in pentolino a fuoco basso, mescolando."
    ],
@@ -255,32 +222,6 @@
     "#c9772f",
     "#7a9e4d"
    ]
-  },
-  "pizza": {
-   "ingredienti": [
-    "2 rotoli di pasta per pizza",
-    "300 g di passata di pomodoro",
-    "2 mozzarelle",
-    "1 zucchina",
-    "½ melanzana",
-    "Origano, olio, sale"
-   ],
-   "nome": "Pizza in teglia con verdure",
-   "passi": [
-    "Accendi il forno a 230 °C, statico, e lascialo scaldare almeno 10 minuti.",
-    "Lava zucchina e melanzana e tagliale a fette sottilissime (2–3 mm): così cuociono insieme alla pizza.",
-    "In una ciotola condisci la passata con 1 cucchiaio d'olio, un pizzico di sale e l'origano.",
-    "Srotola la pasta per pizza nelle teglie lasciando la sua carta forno sotto. Spalma la passata con il dorso di un cucchiaio, lasciando 1 cm di bordo libero.",
-    "Disponi sopra le fette di verdura, un pizzico di sale e un filo d'olio.",
-    "Inforna nella parte bassa del forno per 10 minuti. Intanto taglia la mozzarella a pezzetti e lasciala sgocciolare in un colino.",
-    "Aggiungi la mozzarella e cuoci altri 6–8 minuti, finché il bordo è dorato e la mozzarella fusa. Se hai due teglie, scambiale di ripiano a metà cottura."
-   ],
-   "portabile": false,
-   "porzioni": "2 porzioni",
-   "tempo": "30 min",
-   "tipo": "vegetariano",
-   "forma": "pizza",
-   "colori": []
   },
   "risotto": {
    "ingredienti": [
@@ -315,20 +256,21 @@
   "vellutata": {
    "ingredienti": [
     "500 g di zucca",
-    "1 patata",
+    "2 patate",
     "1 carota",
     "½ cipolla",
-    "300 ml di bevanda al cocco (il resto del brick del curry; quello che avanza si può bere a colazione)",
+    "Dado o brodo vegetale (quello che avete in casa)",
     "Pane casereccio",
     "1 confezione di hummus (200 g)",
     "Olio, sale, pepe"
    ],
    "nome": "Vellutata di zucca con crostoni e hummus",
    "passi": [
-    "Sbuccia zucca, patata e carota e tagliale a pezzi di circa 3 cm; taglia la cipolla in quattro.",
-    "Metti tutto in una pentola e aggiungi acqua fredda quanto basta a coprire appena le verdure. Aggiungi un cucchiaino di sale.",
-    "Porta a bollore, poi abbassa a fuoco medio-basso, metti il coperchio e cuoci 20 minuti, finché una forchetta entra nelle verdure senza fatica.",
-    "Spegni e togli quasi tutta l'acqua di cottura (tienila in una tazza): la bevanda al cocco è liquida e la vellutata deve restare densa. Aggiungi la bevanda al cocco e frulla con il frullatore a immersione finché è liscia. Se è troppo densa, aggiungi poco alla volta un po' dell'acqua tenuta da parte.",
+    "Sbuccia zucca, patate e carota e tagliale a pezzi di circa 3 cm; taglia la cipolla in quattro.",
+    "Metti tutto in una pentola, aggiungi 2 cucchiai d'olio e mescola a fuoco medio per 3 minuti: le verdure si insaporiscono.",
+    "Aggiungi acqua calda quanto basta a coprire appena le verdure e mezzo dado vegetale sbriciolato (o il brodo vegetale al posto dell'acqua). Non aggiungere sale per ora: il dado è già salato.",
+    "Porta a bollore a fuoco alto, poi abbassa a fuoco medio-basso, metti il coperchio e cuoci 20 minuti, finché una forchetta entra nelle verdure senza fatica.",
+    "Spegni e togli con un mestolo circa metà del liquido (tienilo in una tazza). Frulla con il frullatore a immersione, tenendolo ben dentro la pentola per non schizzare, finché è liscia: le due patate la rendono cremosa anche senza bevanda al cocco. Se è troppo densa, aggiungi poco alla volta il liquido tenuto da parte.",
     "Assaggia e aggiungi sale e pepe se serve.",
     "Taglia il pane a fette e tostalo in una padella asciutta a fuoco medio, 2 minuti per lato, oppure 5 minuti in forno a 200 °C. Spalmaci sopra l'hummus.",
     "Servi la vellutata con un filo d'olio crudo e i crostoni a parte."
@@ -418,17 +360,17 @@
     "2 zucchine",
     "1 limone (scorza e succo)",
     "1 spicchio d'aglio",
-    "30 g di mandorle a lamelle (facoltative)",
+    "30 g di anacardi (quelli che avete in casa, al posto delle mandorle; facoltativi)",
     "Olio, sale, pepe"
    ],
    "passi": [
     "Metti sul fuoco una pentola con circa 2 litri d'acqua per la pasta.",
     "Lava le zucchine e tagliale a rondelle sottili. Schiaccia lo spicchio d'aglio con il palmo della mano (resta intero, così poi lo togli).",
-    "Tosta le mandorle in una padella asciutta a fuoco medio per 2 minuti, mescolando, finché sono dorate. Mettile da parte.",
+    "Trita grossolanamente gli anacardi con un coltello su un tagliere (pezzetti grandi come un chicco di riso). Tostali in una padella antiaderente asciutta a fuoco medio per 2-3 minuti, mescolando, finché sono dorati e profumano: attenzione, bruciano in fretta. Mettili da parte in una ciotolina.",
     "Nella stessa padella metti 2 cucchiai d'olio e l'aglio a fuoco medio. Dopo 1 minuto aggiungi le zucchine e un pizzico di sale e cuocile 8 minuti mescolando, finché sono morbide e un po' dorate. Togli l'aglio.",
     "Quando l'acqua bolle, salala e cuoci la pasta per il tempo della confezione. Prima di scolarla, tieni da parte un mestolo dell'acqua di cottura.",
     "Versa la pasta nella padella con le zucchine, aggiungi metà dell'acqua tenuta da parte, la scorza grattugiata del limone e un po' del suo succo. Mescola a fuoco vivo per 1 minuto: si forma un sughetto cremoso.",
-    "Servi con le mandorle sopra, un filo d'olio e pepe."
+    "Servi con gli anacardi tostati sopra, un filo d'olio e pepe."
    ],
    "forma": "ciotola",
    "colori": [
@@ -465,6 +407,72 @@
     "#f7e7c4",
     "#ffffff",
     "#3f7d3a"
+   ]
+  },
+  "currylenticchiespinaci": {
+   "nome": "Curry di lenticchie rosse e spinaci",
+   "tipo": "vegano",
+   "tempo": "30 min",
+   "porzioni": "2 porzioni",
+   "portabile": false,
+   "ingredienti": [
+    "125 g di lenticchie rosse",
+    "1 lattina di pomodori pelati",
+    "100 g di spinacino fresco (quello che avete in casa; in alternativa 100 g di spinaci surgelati)",
+    "½ cipolla, 1 spicchio d'aglio",
+    "1 cucchiaino di curry in polvere",
+    "400 ml d'acqua",
+    "150 g di riso basmati",
+    "Olio, sale, limone"
+   ],
+   "passi": [
+    "Taglia la cipolla a pezzettini piccoli (circa mezzo centimetro) e trita lo spicchio d'aglio sbucciato. Metti le lenticchie in un colino e sciacquale sotto l'acqua corrente finché l'acqua esce chiara.",
+    "In una pentola media metti 2 cucchiai d'olio a fuoco medio e cuoci cipolla e aglio per 5 minuti, mescolando con un cucchiaio di legno: devono diventare morbidi e trasparenti, senza scurirsi. Se iniziano a dorare troppo, abbassa il fuoco e aggiungi un cucchiaio d'acqua.",
+    "Aggiungi il cucchiaino di curry e mescola per 1 minuto a fuoco medio: deve profumare, non bruciare.",
+    "Aggiungi le lenticchie, i pelati (schiacciali nella pentola con il dorso del cucchiaio), 400 ml d'acqua e un cucchiaino raso di sale. Mescola bene e alza a fuoco alto finché inizia a bollire.",
+    "Appena bolle, abbassa a fuoco basso e cuoci 18-20 minuti senza coperchio, mescolando ogni 2-3 minuti perché le lenticchie tendono ad attaccarsi al fondo. Sono pronte quando si sfaldano e il curry è denso come una crema: se si asciuga troppo e attacca, aggiungi mezzo bicchiere d'acqua; se è ancora acquoso, lascialo qualche minuto in più.",
+    "Intanto prepara il riso: in un'altra pentola porta a bollore circa 1,5 litri d'acqua, aggiungi un cucchiaino di sale e cuoci il riso per il tempo scritto sulla confezione (di solito 10-12 minuti). Scolalo con il colino.",
+    "Lava lo spinacino e, negli ultimi 2 minuti di cottura del curry, mettilo nella pentola e mescola: si affloscia in pochi secondi. (Se usi gli spinaci surgelati, mettili 5 minuti prima della fine.)",
+    "Spegni, assaggia e aggiungi un pizzico di sale se serve e qualche goccia di limone. Servi il curry sopra il riso."
+   ],
+   "forma": "ciotola",
+   "colori": [
+    "#e8a53a",
+    "#f6e7c8",
+    "#3f7d3a",
+    "#d9772a"
+   ]
+  },
+  "tegliaverdure": {
+   "nome": "Teglia di patate e verdure al pomodoro con mozzarella",
+   "tipo": "vegetariano",
+   "tempo": "40 min",
+   "porzioni": "2 porzioni",
+   "portabile": false,
+   "ingredienti": [
+    "400 g di patate",
+    "1 zucchina",
+    "½ melanzana",
+    "300 g di passata di pomodoro",
+    "2 mozzarelle",
+    "Origano, olio, sale"
+   ],
+   "passi": [
+    "Accendi il forno a 200 °C, modalità statica, e lascialo scaldare mentre tagli le verdure.",
+    "Sbuccia le patate e tagliale a fette sottili, circa 3 mm (più sono sottili, prima cuociono). Lava zucchina e melanzana, togli le estremità e tagliale a rondelle di circa 5 mm.",
+    "In una ciotola condisci la passata con 1 cucchiaio d'olio, un pizzico di sale e mezzo cucchiaino di origano.",
+    "Prendi una teglia da forno (circa 30 × 20 cm) e ungila con 1 cucchiaio d'olio. Stendi sul fondo 3 cucchiai di passata, poi le fette di patata sovrapposte di poco, poi zucchine e melanzana. Versa sopra il resto della passata distribuendola con il dorso del cucchiaio, aggiungi un pizzico di sale e un filo d'olio.",
+    "Copri la teglia con un foglio di carta alluminio (così le verdure cuociono al vapore e non si seccano) e inforna nel ripiano centrale per 20 minuti.",
+    "Intanto taglia le mozzarelle a cubetti e mettile in un colino, così perdono il latte e non annacquano la teglia.",
+    "Togli l'alluminio (attenzione al vapore caldo) e controlla le patate con una forchetta: devono entrare quasi senza fatica. Se sono ancora dure, rimetti in forno 5 minuti.",
+    "Distribuisci la mozzarella sopra e cuoci altri 8-10 minuti senza alluminio, finché è fusa e i bordi sono dorati. Lascia riposare 5 minuti prima di servire, così si taglia meglio."
+   ],
+   "forma": "pizza",
+   "colori": [
+    "#d94f30",
+    "#f4e9d8",
+    "#7fb347",
+    "#6a3d6e"
    ]
   }
  },
@@ -564,13 +572,6 @@
    "prezzo": 1.29
   },
   {
-   "id": "panini",
-   "nome": "Panini per hamburger",
-   "qty": "4 pezzi",
-   "reparto": "Pane",
-   "prezzo": 1.19
-  },
-  {
    "id": "pane",
    "nome": "Pane casereccio",
    "qty": "1 pezzo",
@@ -606,14 +607,6 @@
    "reparto": "Frigo",
    "prezzo": 4.98,
    "casa": "burgerperpaninolidl"
-  },
-  {
-   "id": "pastapizza",
-   "nome": "Pasta per pizza stesa",
-   "qty": "2 rotoli",
-   "reparto": "Frigo",
-   "prezzo": 2.38,
-   "casa": "pastaperpizza"
   },
   {
    "id": "gnocchi",
@@ -667,13 +660,6 @@
    "prezzo": 0.79
   },
   {
-   "id": "bevandacocco",
-   "nome": "Bevanda al cocco",
-   "qty": "1 brick da 1 litro",
-   "reparto": "Dispensa",
-   "prezzo": 1.49
-  },
-  {
    "id": "basmati",
    "nome": "Riso basmati",
    "qty": "1 kg",
@@ -688,13 +674,6 @@
    "prezzo": 2.19
   },
   {
-   "id": "ditalini",
-   "nome": "Pasta ditalini",
-   "qty": "500 g",
-   "reparto": "Dispensa",
-   "prezzo": 0.69
-  },
-  {
    "id": "penne",
    "nome": "Penne",
    "qty": "500 g",
@@ -707,13 +686,6 @@
    "qty": "400 g",
    "reparto": "Dispensa",
    "prezzo": 1.49
-  },
-  {
-   "id": "mandorle",
-   "nome": "Mandorle a lamelle",
-   "qty": "1 bustina (facoltative)",
-   "reparto": "Dispensa",
-   "prezzo": 1.79
   },
   {
    "id": "curry",
@@ -767,28 +739,16 @@
    "qty": "circa 375 g"
   },
   {
-   "nome": "Pasta ditalini",
-   "qty": "circa 200 g"
-  },
-  {
-   "nome": "Penne",
-   "qty": "circa 320 g"
-  },
-  {
    "nome": "Farro perlato",
    "qty": "circa 200 g"
   },
   {
    "nome": "Spinaci surgelati",
-   "qty": "circa 700 g"
+   "qty": "circa 800 g"
   },
   {
    "nome": "Piselli surgelati",
    "qty": "circa 300 g"
-  },
-  {
-   "nome": "Mandorle a lamelle",
-   "qty": "circa 70 g"
   },
   {
    "nome": "Curry in polvere",
@@ -805,15 +765,15 @@
    "piatti": [
     "Burger vegetali con patate al forno",
     "Chili sin carne con riso",
-    "Curry di lenticchie rosse e cocco",
+    "Curry di lenticchie rosse e spinaci",
     "Frittata in padella con patate e spinaci",
     "Gnocchi al pomodoro e mozzarella",
     "Insalata di farro, mozzarelline e pomodorini",
     "Insalata di riso con piselli, mais e uova",
     "Pasta con zucchine, limone e mandorle",
     "Pasta e ceci",
-    "Pizza in teglia con verdure",
     "Risotto alla zucca e rosmarino",
+    "Teglia di patate e verdure al pomodoro con mozzarella",
     "Vellutata di zucca con crostoni e hummus",
     "Wrap con hummus e verdure grigliate"
    ]
