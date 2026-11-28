@@ -1,18 +1,6 @@
 {
  "casa": [
   {
-   "id": "patatedolci",
-   "nome": "Patate dolci",
-   "reparto": "Frutta e verdura",
-   "ce": false
-  },
-  {
-   "id": "spinacino",
-   "nome": "Spinacino",
-   "reparto": "Frutta e verdura",
-   "ce": false
-  },
-  {
    "id": "cotolettevegetalimegliol",
    "nome": "Cotolette vegetali (meglio Lidl)",
    "reparto": "Frigo",
@@ -22,12 +10,6 @@
    "id": "mozzarellabiopoli",
    "nome": "Mozzarella bio (Poli)",
    "reparto": "Frigo",
-   "ce": true
-  },
-  {
-   "id": "assorbenti",
-   "nome": "Assorbenti",
-   "reparto": "Casa e igiene",
    "ce": true
   },
   {
@@ -49,9 +31,75 @@
    "ce": true
   },
   {
+   "id": "assorbenti",
+   "nome": "Assorbenti",
+   "reparto": "Casa e igiene",
+   "ce": false
+  },
+  {
+   "id": "pastaperpizza",
+   "nome": "Pasta per pizza",
+   "reparto": "Frigo",
+   "ce": false
+  },
+  {
    "id": "pomodorinipolilidl",
    "nome": "Pomodorini (Poli/Lidl)",
    "reparto": "Frutta e verdura",
+   "ce": true
+  },
+  {
+   "id": "bananeitaliane",
+   "nome": "Banane (italiane)",
+   "reparto": "Frutta e verdura",
+   "ce": true
+  },
+  {
+   "id": "cetriolo",
+   "nome": "Cetriolo",
+   "reparto": "Frutta e verdura",
+   "ce": true
+  },
+  {
+   "id": "patatedolci",
+   "nome": "Patate dolci",
+   "reparto": "Frutta e verdura",
+   "ce": true
+  },
+  {
+   "id": "spinacino",
+   "nome": "Spinacino",
+   "reparto": "Frutta e verdura",
+   "ce": true
+  },
+  {
+   "id": "hummus",
+   "nome": "Hummus",
+   "reparto": "Frigo",
+   "ce": true
+  },
+  {
+   "id": "paneafetterustico",
+   "nome": "Pane a fette rustico",
+   "reparto": "Pane",
+   "ce": false
+  },
+  {
+   "id": "pane",
+   "nome": "Pane casereccio",
+   "reparto": "Pane",
+   "ce": true
+  },
+  {
+   "id": "cereali",
+   "nome": "Cereali",
+   "reparto": "Dispensa",
+   "ce": true
+  },
+  {
+   "id": "cmx07pd11",
+   "nome": "Kinder brioss",
+   "reparto": "Altro",
    "ce": true
   }
  ],
@@ -81,8 +129,12 @@
   "2026-11-30:spezie",
   "2026-11-30:spinaci",
   "2026-11-30:piselli",
-  "2026-11-30:patate"
+  "2026-11-30:patate",
+  "2026-11-30:cipolle",
+  "2026-11-30:pomodorini",
+  "2026-11-30:zucca",
+  "2026-11-30:fagioli"
  ],
  "extra": [],
- "esportato": "2026-11-27"
+ "esportato": "2026-11-28"
 }
