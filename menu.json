@@ -1,782 +1,648 @@
 {
- "titolo": "30 novembre – 6 dicembre",
- "inizio": "2026-11-30",
- "nota": "Aggiornato il 29 novembre: la pasta per pizza non c'è, quindi venerdì sera teglia di patate e verdure con mozzarella; senza bevanda al cocco il curry di martedì diventa curry di lenticchie e spinaci (con lo spinacino di casa) e la vellutata di domenica si fa col brodo; pasta e ceci con le penne, burger con il pane in cassetta, anacardi al posto delle mandorle.\nUn solo pranzo a doppia dose: la pasta e ceci di lunedì. L'altra metà la mangiate martedì a pranzo oppure lunedì sera. Tutte le altre ricette sono per 2 porzioni.",
- "offerte": [],
- "giorni": [
-  {
-   "giorno": "Lunedì",
-   "pranzo": {
-    "id": "pastaceci",
-    "nota": "Doppia dose: l'altra metà domani a pranzo o stasera"
-   },
-   "cena": {
-    "id": "frittata"
-   }
+  "titolo": "7 – 13 dicembre",
+  "inizio": "2026-12-07",
+  "nota": "Un solo pranzo a doppia dose: la minestra di farro di venerdì (4 porzioni); l'altra metà la mangiate sabato a pranzo (o venerdì sera). Tutte le altre ricette sono per 2 porzioni. Dalla dispensa e da casa usate farro, riso basmati e Carnaroli, lenticchie rosse, spinaci e piselli surgelati, curry, cumino e paprika, tofu, cotolette vegetali, mozzarella, uova, spätzle, pasta integrale, orzo, anacardi, pane casereccio, avocado, melanzana, zucchine, peperoni, carote, patate, patate dolci, pomodorini, cetriolo e insalata: prima di andare al Lidl controlla che di queste verdure fresche ce ne sia abbastanza (se mancano zucchine o peperoni compratele). Il volantino Lidl che ho trovato vale fino a mercoledì 9 dicembre: quello della settimana dal 7 non era leggibile, quindi fai la spesa lunedì o martedì per avere i prezzi indicati.",
+  "offerte": [
+    {
+      "nome": "Broccoli",
+      "prezzo": "€ 0,99",
+      "nota": "volantino valido fino a mercoledì 9 dicembre: compra lunedì o martedì"
+    },
+    {
+      "nome": "Base per pizza rettangolare Chef Select",
+      "prezzo": "€ 1,49",
+      "nota": "era € 2,98; per la pizza di venerdì (valida fino al 9 dicembre)"
+    },
+    {
+      "nome": "Zucchine",
+      "prezzo": "€ 1,29",
+      "nota": "se ne servono più di quelle che hai in casa (ne usi 4 in settimana)"
+    },
+    {
+      "nome": "Peperoni misti",
+      "prezzo": "€ 1,99",
+      "nota": "se ne servono più di quelli di casa (ne usi 3 in settimana)"
+    }
+  ],
+  "giorni": [
+    {
+      "giorno": "Lunedì",
+      "pranzo": {
+        "id": "pastabroccoli"
+      },
+      "cena": {
+        "id": "tofucurry"
+      }
+    },
+    {
+      "giorno": "Martedì",
+      "pranzo": {
+        "id": "spatzlespinaci"
+      },
+      "cena": {
+        "id": "cotolettepatatedolci"
+      }
+    },
+    {
+      "giorno": "Mercoledì",
+      "pranzo": {
+        "id": "orzotto"
+      },
+      "cena": {
+        "id": "uovapomodoro"
+      }
+    },
+    {
+      "giorno": "Giovedì",
+      "pranzo": {
+        "id": "cecispinaci"
+      },
+      "cena": {
+        "id": "pastaavocado"
+      }
+    },
+    {
+      "giorno": "Venerdì",
+      "pranzo": {
+        "id": "zuppafarro",
+        "nota": "Doppia dose: l'altra metà domani a pranzo o stasera"
+      },
+      "cena": {
+        "id": "pizzaverdure"
+      }
+    },
+    {
+      "giorno": "Sabato",
+      "pranzo": {
+        "id": "zuppafarro",
+        "nota": "Avanzi di venerdì"
+      },
+      "cena": {
+        "id": "seitanpizzaiola"
+      }
+    },
+    {
+      "giorno": "Domenica",
+      "pranzo": {
+        "id": "risottopiselli"
+      },
+      "cena": {
+        "id": "cremalenticchie"
+      }
+    }
+  ],
+  "ricette": {
+    "pastabroccoli": {
+      "nome": "Pasta integrale con broccoli e anacardi",
+      "tipo": "vegano",
+      "tempo": "25 min",
+      "porzioni": "2 porzioni",
+      "portabile": false,
+      "ingredienti": [
+        "180 g di pasta integrale",
+        "1 broccolo (circa 400 g)",
+        "2 spicchi d'aglio",
+        "30 g di anacardi",
+        "½ limone (l'altra metà serve giovedì per la pasta all'avocado)",
+        "Olio, sale, pepe"
+      ],
+      "passi": [
+        "Riempi una pentola larga con 2 litri d'acqua, mettici il coperchio e mettila sul fuoco alto: serve a far bollire l'acqua più in fretta.",
+        "Mentre l'acqua scalda, lava il broccolo e stacca le cime (i 'fiori') tagliandole a pezzi grandi come una noce. Il gambo sbucciato con il coltello si taglia a rondelle spesse 1 cm: si mangia anche quello.",
+        "Quando l'acqua bolle a grosse bolle, togli il coperchio, aggiungi 1 cucchiaio raso di sale grosso e butta la pasta nella pentola, sempre a fuoco alto. Mescola subito col cucchiaio di legno e cuocila per il tempo scritto sulla confezione (di solito 10-11 minuti per l'integrale).",
+        "Quando mancano 5 minuti alla fine della cottura, butta i broccoli nella stessa pentola della pasta (fuoco sempre vivace) e rimescola: cuociono insieme alla pasta.",
+        "Nel frattempo, in una padella antiaderente grande metti 3 cucchiai d'olio, 2 spicchi d'aglio schiacciati con il lato piatto del coltello e gli anacardi, a fuoco basso. Scaldali 3 minuti mescolando: devono diventare appena dorati, non scuri. Se l'aglio scurisce toglilo.",
+        "Prima di scolare, prendi con una tazza circa mezzo bicchiere d'acqua di cottura (serve a fare la cremina). Scola pasta e broccoli e versali nella padella con gli anacardi, a fuoco medio. Aggiungi l'acqua di cottura, mescola 2 minuti e schiaccia qualche cimetta con la forchetta contro il bordo della padella: si sfarinano e legano il condimento. Se è troppo asciutta aggiungi un altro goccio d'acqua.",
+        "Spegni il fuoco, spremi il succo di ½ limone, grattugia un po' di scorza gialla (solo la parte gialla, la parte bianca è amara), aggiungi pepe e assaggia per regolare di sale. Servi subito."
+      ],
+      "forma": "ciotola",
+      "colori": [
+        "#c9a66b",
+        "#5f8f3e",
+        "#e8d8a8",
+        "#a86b3c"
+      ]
+    },
+    "tofucurry": {
+      "nome": "Tofu al curry con zucchine e riso basmati",
+      "tipo": "vegano",
+      "tempo": "30 min",
+      "porzioni": "2 porzioni",
+      "portabile": false,
+      "ingredienti": [
+        "250 g di tofu (1 panetto)",
+        "160 g di riso basmati",
+        "2 zucchine",
+        "1 carota",
+        "1 cipolla",
+        "1 cucchiaino di curry in polvere",
+        "3 cucchiai di salsa di soia",
+        "Olio, sale"
+      ],
+      "passi": [
+        "Metti il riso in un colino e sciacqualo sotto l'acqua fredda finché l'acqua che scende è quasi limpida (circa 1 minuto): così non diventa colloso.",
+        "Mettilo in un pentolino con coperchio insieme a 320 ml d'acqua (circa 1 bicchiere e mezzo abbondante) e un pizzico di sale. Coprilo e portalo a bollore a fuoco medio. Appena bolle abbassa al minimo, lascia il coperchio sempre chiuso e cuoci 12 minuti. Poi spegni il fuoco e lascialo riposare coperto altri 5 minuti: sarà sgranato.",
+        "Mentre il riso cuoce, scola il tofu, avvolgilo in un foglio di carta da cucina e premilo per togliere l'acqua. Tagliali a cubetti di 2 cm. Taglia le zucchine a mezzelune spesse 1 cm, la carota a rondelle sottili (3 mm) e la cipolla a fette sottili. Tieni le verdure in una ciotola vicino al fuoco, pronte da cuocere.",
+        "In una padella antiaderente larga scalda 2 cucchiai d'olio a fuoco medio-alto. Aggiungi il tofu e cuocilo 8-10 minuti girandolo ogni tanto con la paletta, finché è dorato su quasi tutti i lati. Se si attacca aggiungi un cucchiaio d'olio. Mettilo in un piatto.",
+        "Nella stessa padella (non serve lavarla) metti 1 cucchiaio d'olio, la cipolla e la carota e cuoci a fuoco medio 5 minuti mescolando: la cipolla deve diventare trasparente.",
+        "Aggiungi le zucchine, il curry e un pizzico di sale e cuoci 5 minuti a fuoco medio, mescolando: le zucchine devono restare un po' sode. Se si attaccano, aggiungi 2 cucchiai d'acqua.",
+        "Rimetti il tofu nella padella, versa la salsa di soia e mezzo bicchiere d'acqua. Alza il fuoco e cuoci 2 minuti finché si forma un sughetto cremoso. Servi sopra il riso sgranato con la forchetta."
+      ],
+      "forma": "ciotola",
+      "colori": [
+        "#f1e3b3",
+        "#e0a82e",
+        "#7aa45a",
+        "#d9742b"
+      ]
+    },
+    "spatzlespinaci": {
+      "nome": "Spätzle saltati con spinacino e anacardi",
+      "tipo": "vegetariano",
+      "tempo": "20 min",
+      "porzioni": "2 porzioni",
+      "portabile": false,
+      "ingredienti": [
+        "1 confezione di spätzle freschi (circa 400 g, tutta)",
+        "150 g di spinacino fresco (tutta la busta)",
+        "1 cipolla",
+        "1 spicchio d'aglio",
+        "20 g di burro",
+        "30 g di anacardi",
+        "Olio, sale, pepe, un pizzico di noce moscata (se ce l'hai)"
+      ],
+      "passi": [
+        "Metti sul fuoco alto una pentola con 2 litri d'acqua e il coperchio. Nel frattempo taglia la cipolla a fette sottilissime e trita l'aglio finemente con il coltello.",
+        "Trita grossolanamente gli anacardi (pezzi di circa mezzo centimetro) e lava lo spinacino in una ciotola d'acqua fredda, poi scolalo e tienilo in una ciotola vicino al fuoco.",
+        "In una padella antiaderente larga metti 1 cucchiaio d'olio e il burro a fuoco medio-basso. Quando il burro si è sciolto, aggiungi la cipolla e cuocila 8 minuti mescolando ogni tanto: deve diventare morbida e trasparente, non scura. Se si asciuga aggiungi 2 cucchiai d'acqua.",
+        "Quando l'acqua bolle forte, aggiungi 1 cucchiaio di sale grosso e butta gli spätzle. Cuocili 2-3 minuti (o come scritto sulla confezione): sono pronti quando salgono a galla. Scolali.",
+        "Aggiungi aglio e anacardi alla padella con la cipolla e scalda 1 minuto a fuoco medio. Poi unisci lo spinacino con un pizzico di sale: in 1-2 minuti si ammorbidisce e diminuisce di volume. Mescola con il cucchiaio di legno.",
+        "Versa gli spätzle scolati nella padella, alza il fuoco a medio-alto e saltali per 3 minuti mescolando spesso, finché si dorano leggermente in qualche punto. Se si attaccano, aggiungi un goccio d'acqua di cottura.",
+        "Spegni il fuoco, aggiungi pepe e la noce moscata e servi subito, ben caldo."
+      ],
+      "forma": "ciotola",
+      "colori": [
+        "#f0d9a0",
+        "#6f9a4a",
+        "#c58f4a",
+        "#e9e2c7"
+      ]
+    },
+    "cotolettepatatedolci": {
+      "nome": "Cotolette vegetali con patate dolci al forno e insalata",
+      "tipo": "vegano",
+      "tempo": "40 min",
+      "porzioni": "2 porzioni",
+      "portabile": false,
+      "ingredienti": [
+        "Cotolette vegetali (quelle che hai in casa, controlla l'etichetta: 2 o 4 pezzi a seconda della confezione)",
+        "2 patate dolci (circa 500 g)",
+        "1 cetriolo",
+        "100 g di pomodorini",
+        "1 busta di insalata (tutta)",
+        "Olio, sale, paprika, aceto"
+      ],
+      "passi": [
+        "Accendi il forno a 210 °C, modalità ventilata se ce l'hai (altrimenti statico), e lascialo scaldare 10 minuti. Metti una teglia con carta forno nel ripiano centrale.",
+        "Lava le patate dolci (la buccia puoi lasciarla, basta strofinarla bene) e tagliale a spicchi spessi circa 1,5 cm. Mettile in una ciotola con 2 cucchiai d'olio, 1 cucchiaino di paprika e un po' di sale e mescolale con le mani, mentre il forno finisce di scaldare.",
+        "Allargale sulla teglia in un solo strato, senza sovrapporle, e mettile in forno per 25-30 minuti. A metà cottura girale con una paletta: sono pronte quando sono morbide dentro (una forchetta entra facilmente) e leggermente caramellate fuori.",
+        "Mentre la teglia è in forno, prepara l'insalata: scola e lava la busta d'insalata, taglia il cetriolo a rondelle sottili, i pomodorini a metà. Mettili in una ciotola grande e condisci all'ultimo momento (non prima, altrimenti appassisce) con 2 cucchiai d'olio, 1 cucchiaio d'aceto e un pizzico di sale.",
+        "Negli ultimi 12 minuti scalda una padella antiaderente a fuoco medio con 2 cucchiai d'olio e cuoci le cotolette 4-5 minuti per lato (controlla anche i tempi sulla confezione): devono essere dorate e croccanti. In alternativa mettile in forno sulla stessa teglia delle patate, 12-15 minuti, girandole a metà.",
+        "Mettile su un foglio di carta da cucina 1 minuto per togliere l'olio in eccesso e servile con le patate dolci e l'insalata."
+      ],
+      "forma": "burger",
+      "colori": [
+        "#d9a45b",
+        "#e0842f",
+        "#8fb65a",
+        "#d94f3a"
+      ]
+    },
+    "orzotto": {
+      "nome": "Orzotto con zucchine e piselli",
+      "tipo": "vegano",
+      "tempo": "35 min",
+      "porzioni": "2 porzioni",
+      "portabile": false,
+      "ingredienti": [
+        "160 g di orzo perlato",
+        "2 zucchine",
+        "100 g di piselli surgelati",
+        "1 cipolla",
+        "1 spicchio d'aglio",
+        "Circa 700 ml di brodo vegetale (acqua calda con il dado)",
+        "Olio, sale, pepe, un po' di prezzemolo"
+      ],
+      "passi": [
+        "Prepara il brodo: in un pentolino metti 700 ml d'acqua e il dado, portalo a leggero bollore a fuoco medio e poi tienilo a fuoco bassissimo, caldo, per tutta la ricetta.",
+        "Taglia la cipolla a pezzetti piccolissimi (grandi come un chicco di riso) e le zucchine a cubetti di 1 cm. Trita l'aglio.",
+        "In una pentola larga metti 3 cucchiai d'olio e la cipolla a fuoco medio-basso. Cuoci 5 minuti mescolando: deve diventare trasparente, non scura.",
+        "Aggiungi l'orzo nella pentola e 'tostalo' (cioè scaldalo a secco nell'olio) per 2 minuti a fuoco medio-basso mescolando sempre: diventa un po' lucido e profuma. Poi aggiungi aglio e zucchine e mescola 1 minuto.",
+        "Versa 2 mestoli di brodo caldo, mescola e lascia cuocere a fuoco medio-basso. Man mano che il liquido viene assorbito (quando il fondo della pentola resta asciutto passando il cucchiaio) aggiungi altro brodo, un mestolo alla volta. Dopo circa 12 minuti aggiungi i piselli ancora congelati.",
+        "Continua così nella pentola, a fuoco medio-basso, per altri 10-12 minuti, fino a quando l'orzo è tenero ma ancora un po' al dente (assaggia un chicco). Se finisci il brodo, usa acqua calda.",
+        "Spegni il fuoco e, nella pentola, aggiungi un filo d'olio, pepe e prezzemolo tritato, copri con il coperchio e lascia riposare 3 minuti: diventa cremoso. Deve restare un po' 'all'onda' (morbido come un risotto); se è troppo asciutto, aggiungi un mestolo di brodo."
+      ],
+      "forma": "ciotola",
+      "colori": [
+        "#e6d6a6",
+        "#7aa84f",
+        "#a6c36b",
+        "#c98a3a"
+      ]
+    },
+    "uovapomodoro": {
+      "nome": "Uova al pomodoro con peperone e pane",
+      "tipo": "vegetariano",
+      "tempo": "30 min",
+      "porzioni": "2 porzioni",
+      "portabile": false,
+      "ingredienti": [
+        "4 uova",
+        "250 g di passata di pomodoro (il resto della bottiglia serve per minestra, pizza e seitan)",
+        "1 peperone",
+        "1 cipolla",
+        "1 spicchio d'aglio",
+        "½ cucchiaino di paprika",
+        "2 fette di pane casereccio",
+        "Olio, sale, pepe, prezzemolo"
+      ],
+      "passi": [
+        "Taglia la cipolla a fette sottili e il peperone a cubetti di 1 cm (togli il picciolo, i semi e le parti bianche interne). Trita l'aglio e tieni tutto in una ciotola vicino al fuoco.",
+        "In una padella larga con coperchio (24-28 cm) scalda 3 cucchiai d'olio a fuoco medio. Aggiungi cipolla e peperone con un pizzico di sale, copri e cuoci 10 minuti mescolando ogni tanto, finché il peperone è morbido. Se si attacca aggiungi 2 cucchiai d'acqua.",
+        "Nella stessa padella, a fuoco medio, aggiungi aglio e paprika e mescola 1 minuto. Versa la passata e mezzo bicchiere d'acqua, aggiusta di sale e cuoci a fuoco medio-basso senza coperchio per 8-10 minuti, finché il sugo si addensa (quando passi il cucchiaio sul fondo resta una striscia).",
+        "Con la padella a fuoco basso, rompi ogni uovo in una tazzina, uno per volta: se ti cade un pezzo di guscio lo togli facilmente. Con il cucchiaio fai 4 piccoli incavi nel sugo e fai scivolare un uovo in ognuno, piano.",
+        "Metti il coperchio sulla padella, abbassa il fuoco al minimo e cuoci 5-7 minuti: sono pronte quando l'albume è tutto bianco e non trasparente e il tuorlo è ancora morbido (per il tuorlo sodo, 10 minuti).",
+        "Mentre cuociono, tosta le fette di pane 2 minuti per lato in una padella asciutta a fuoco medio (oppure nel forno già acceso a 200 °C, 5 minuti).",
+        "Spolvera con pepe e prezzemolo e servi nella padella al centro del tavolo, con il pane per intingere nel sugo."
+      ],
+      "forma": "frittata",
+      "colori": [
+        "#d9472f",
+        "#f4e3a1",
+        "#e0a43a",
+        "#6f9a4a"
+      ]
+    },
+    "cecispinaci": {
+      "nome": "Ceci e spinaci al cumino con riso basmati",
+      "tipo": "vegano",
+      "tempo": "30 min",
+      "porzioni": "2 porzioni",
+      "portabile": false,
+      "ingredienti": [
+        "1 barattolo o lattina di ceci (circa 400 g)",
+        "250 g di spinaci surgelati (dalla dispensa)",
+        "160 g di riso basmati",
+        "1 cipolla",
+        "1 spicchio d'aglio",
+        "1 cucchiaino di cumino",
+        "½ cucchiaino di paprika",
+        "Olio, sale, pepe"
+      ],
+      "passi": [
+        "Sciacqua il riso in un colino sotto l'acqua fredda finché l'acqua è quasi limpida. Mettilo in un pentolino con coperchio con 320 ml d'acqua e un pizzico di sale, coprilo e portalo a bollore a fuoco medio.",
+        "Appena bolle abbassa il fuoco al minimo sotto il pentolino, lascia il coperchio chiuso e cuoci 12 minuti. Poi spegni e lascia riposare coperto 5 minuti: sarà sgranato.",
+        "Mentre il riso cuoce, taglia la cipolla a pezzetti piccoli e trita l'aglio. Scola i ceci e sciacquali sotto l'acqua fredda per togliere il liquido di conservazione.",
+        "In una padella larga con coperchio scalda 3 cucchiai d'olio a fuoco medio e cuoci la cipolla 5 minuti, mescolando, finché diventa trasparente. Aggiungi aglio, cumino e paprika e mescola 1 minuto: le spezie devono profumare, senza bruciare.",
+        "Nella stessa padella aggiungi gli spinaci ancora congelati e mezzo bicchiere d'acqua, copri e cuoci a fuoco medio 8 minuti, mescolando e rompendo i blocchi con il cucchiaio di legno, finché sono sciolti e caldi.",
+        "Unisci i ceci nella padella, aggiungi un po' di sale e pepe e cuoci scoperto 8 minuti a fuoco medio-basso. Schiaccia 3-4 cucchiai di ceci con la forchetta contro il bordo: il sugo diventa cremoso. Se è troppo asciutto aggiungi un goccio d'acqua calda.",
+        "Sgrana il riso con la forchetta e servilo con i ceci e gli spinaci sopra."
+      ],
+      "forma": "ciotola",
+      "colori": [
+        "#e8d9a0",
+        "#4f7f3a",
+        "#d9a441",
+        "#b55a2e"
+      ]
+    },
+    "pastaavocado": {
+      "nome": "Pasta integrale con crema di avocado e pomodorini",
+      "tipo": "vegano",
+      "tempo": "20 min",
+      "porzioni": "2 porzioni",
+      "portabile": false,
+      "ingredienti": [
+        "180 g di pasta integrale",
+        "2 avocado maturi (tutti)",
+        "½ limone (l'altra metà l'hai usata lunedì)",
+        "150 g di pomodorini",
+        "1 spicchio d'aglio piccolo",
+        "Olio, sale, pepe, prezzemolo"
+      ],
+      "passi": [
+        "Metti sul fuoco alto una pentola con 2 litri d'acqua e il coperchio. Quando bolle forte, togli il coperchio, aggiungi 1 cucchiaio raso di sale grosso e butta la pasta, mescolando subito. Cuocila per il tempo scritto sulla confezione (di solito 10-11 minuti).",
+        "Intanto, mentre la pasta cuoce sul fuoco, taglia gli avocado a metà, togli il nocciolo e raccogli la polpa con un cucchiaio in una ciotola alta. Aggiungi il succo di ½ limone (subito, così non annerisce), 2 cucchiai d'olio, l'aglio e un pizzico di sale.",
+        "Frullala nella ciotola, mentre la pentola resta sul fuoco, con il frullatore a immersione (o schiacciala con la forchetta fino a farla cremosa): se è troppo densa aggiungi 2-3 cucchiai d'acqua. Assaggia e regola di sale e pepe.",
+        "Taglia i pomodorini in quarti e mettili in una ciotola con un pizzico di sale e un filo d'olio, lontano dal fuoco.",
+        "Prima di scolare, prendi mezzo bicchiere d'acqua di cottura. Scola la pasta e rimettila nella pentola vuota con il fuoco spento. Aggiungi la crema di avocado e 2-3 cucchiai d'acqua di cottura e mescola bene: la crema si scalda e avvolge la pasta senza cuocere (l'avocado caldo troppo diventa amaro).",
+        "Servi nei piatti con sopra i pomodorini, il prezzemolo tritato e una macinata di pepe."
+      ],
+      "forma": "ciotola",
+      "colori": [
+        "#d8c28a",
+        "#a3b84a",
+        "#d94a3a",
+        "#f1ecd0"
+      ]
+    },
+    "zuppafarro": {
+      "nome": "Minestra di farro e verdure (doppia dose)",
+      "tipo": "vegano",
+      "tempo": "40 min",
+      "porzioni": "4 porzioni (doppia dose)",
+      "portabile": false,
+      "ingredienti": [
+        "200 g di farro perlato (dalla dispensa)",
+        "2 carote",
+        "2 coste di sedano",
+        "1 cipolla",
+        "1 patata",
+        "Circa 80 g di passata (5 cucchiai; il resto della bottiglia serve per uova, pizza e seitan)",
+        "1 foglia di alloro",
+        "1,5 litri di acqua con il dado",
+        "Olio, sale, pepe, rosmarino secco"
+      ],
+      "passi": [
+        "Taglia la cipolla, le carote, il sedano e la patata sbucciata a cubetti di 1 cm: più sono piccoli, più cuociono in fretta. Metti 1,5 litri d'acqua con il dado in un pentolino e scaldali a fuoco medio.",
+        "In una pentola alta scalda 4 cucchiai d'olio a fuoco medio e aggiungi cipolla, carote e sedano. Cuoci 6-7 minuti mescolando ogni tanto: devono ammorbidirsi, non friggere. Se si attacca aggiungi un goccio d'acqua.",
+        "Nella pentola, a fuoco medio, aggiungi la patata, la passata, il rosmarino e l'alloro e mescola 1 minuto. Sciacqua il farro in un colino e versalo nella pentola.",
+        "Versa il brodo caldo nella pentola, porta a bollore a fuoco medio, poi abbassa a fuoco medio-basso, metti il coperchio un po' sfalsato e cuoci 25 minuti mescolando ogni tanto.",
+        "La minestra nella pentola è pronta quando il farro è tenero ma ancora un po' al dente (assaggia un chicco) e il liquido si è ristretto come in una zuppa densa. Se si asciuga troppo aggiungi acqua calda, se è troppo brodosa cuoci scoperta a fuoco medio altri 5 minuti.",
+        "Togli l'alloro, assaggia e regola di sale e pepe. Servi metà ben calda con un filo d'olio crudo.",
+        "Per l'altra metà: lasciala raffreddare in pentola 20 minuti, poi mettila in una ciotola con coperchio in frigo (entro 2 ore). Sabato scaldala in un pentolino a fuoco medio-basso per 5 minuti con mezzo bicchiere d'acqua, mescolando: il farro assorbe liquido, quindi la zuppa si ispessisce in frigo."
+      ],
+      "forma": "ciotola",
+      "colori": [
+        "#e0c58a",
+        "#d9783a",
+        "#8fb04f",
+        "#f0e6c8"
+      ]
+    },
+    "pizzaverdure": {
+      "nome": "Pizza rettangolare con melanzana e mozzarella",
+      "tipo": "vegetariano",
+      "tempo": "35 min",
+      "porzioni": "2 porzioni",
+      "portabile": false,
+      "ingredienti": [
+        "1 base per pizza rettangolare (circa 400 g)",
+        "120 g di passata di pomodoro",
+        "1 melanzana (tutta)",
+        "125 g di mozzarella (quella di casa, tutta)",
+        "Origano, olio, sale"
+      ],
+      "passi": [
+        "Accendi il forno a 220 °C statico (o 200 °C ventilato) e lascialo scaldare 15 minuti. Metti dentro la teglia vuota: scalda anche lei. Togli la base dal frigo e lasciala a temperatura ambiente: si stende meglio.",
+        "Taglia la melanzana a fette sottili (5 mm). In una padella antiaderente scalda 2 cucchiai d'olio a fuoco medio e cuoci le fette 3 minuti per lato (in due volte), finché sono morbide e dorate. Mettile su carta da cucina e salale appena. Le melanzane assorbono molto olio: aggiungine poco per volta.",
+        "Mentre il forno scalda, scola la mozzarella, tagliala a cubetti piccoli e lasciala 10 minuti in una ciotola foderata di carta da cucina: l'acqua in eccesso renderebbe la pizza molle.",
+        "Srotola la base con la sua carta forno sopra una teglia. In una ciotola mescola la passata con 1 cucchiaio d'olio, un pizzico di sale e un po' d'origano.",
+        "Spalma la salsa sulla base, già sulla teglia, con il dorso del cucchiaio, lasciando 1 cm di bordo libero. Aggiungi le fette di melanzana e i cubetti di mozzarella.",
+        "Inforna la teglia sul ripiano più basso del forno per 12-15 minuti: è pronta quando i bordi sono dorati, il fondo è croccante (sollevala con la paletta per controllare) e la mozzarella è sciolta.",
+        "Sfornala, lasciala riposare 2 minuti, aggiungi un filo d'olio e un po' d'origano e tagliala con la rotella o con un coltello grande."
+      ],
+      "forma": "pizza",
+      "colori": [
+        "#e8c98a",
+        "#d9472f",
+        "#f4efe0",
+        "#7b4a6b"
+      ]
+    },
+    "seitanpizzaiola": {
+      "nome": "Seitan alla pizzaiola con peperoni e patate",
+      "tipo": "vegano",
+      "tempo": "40 min",
+      "porzioni": "2 porzioni",
+      "portabile": false,
+      "ingredienti": [
+        "250 g di seitan",
+        "250 g di passata di pomodoro (tutto il resto della bottiglia)",
+        "2 peperoni",
+        "3 patate (circa 500 g)",
+        "1 spicchio d'aglio",
+        "½ cucchiaino di paprika",
+        "Origano, olio, sale, pepe"
+      ],
+      "passi": [
+        "Sbuccia le patate, lavale e tagliale a cubetti di 1,5 cm. Taglia i peperoni a strisce larghe 1 cm (senza semi e senza parti bianche) e trita l'aglio; tieni tutto in una ciotola vicino al fuoco.",
+        "In una padella larga con coperchio scalda 3 cucchiai d'olio a fuoco medio e aggiungi le patate con un pizzico di sale e la paprika. Copri e cuoci 15 minuti, mescolando ogni 3-4 minuti, finché sono quasi morbide (la forchetta entra con un po' di resistenza). Se si attaccano, aggiungi 2 cucchiai d'acqua.",
+        "Mentre le patate cuociono, taglia il seitan a fette spesse 1 cm. In una seconda padella antiaderente scalda 2 cucchiai d'olio a fuoco medio-alto e doralo 3 minuti per lato; toglilo in un piatto.",
+        "Nella stessa padella del seitan metti i peperoni, l'aglio e un pizzico di sale e cuoci a fuoco medio 6 minuti mescolando: devono ammorbidirsi.",
+        "Versa la passata, mezzo bicchiere d'acqua e un po' d'origano nella padella dei peperoni, mescola e cuoci a fuoco medio-basso 5 minuti. Rimetti dentro il seitan e cuoci altri 5 minuti con il coperchio, finché il sugo si è addensato.",
+        "Unisci il tutto alle patate (o servi insieme in un piatto grande), assaggia e regola di sale e pepe. Servi caldo; se il sugo è troppo asciutto aggiungi un goccio d'acqua."
+      ],
+      "forma": "burger",
+      "colori": [
+        "#b5472f",
+        "#c98a4a",
+        "#d9a43a",
+        "#6f9a4a"
+      ]
+    },
+    "risottopiselli": {
+      "nome": "Risotto ai piselli",
+      "tipo": "vegetariano",
+      "tempo": "35 min",
+      "porzioni": "2 porzioni",
+      "portabile": false,
+      "ingredienti": [
+        "160 g di riso Carnaroli (dalla dispensa)",
+        "150 g di piselli surgelati",
+        "1 cipolla piccola",
+        "20 g di burro",
+        "Circa 800 ml di brodo vegetale (acqua calda con il dado)",
+        "Olio, sale, pepe"
+      ],
+      "passi": [
+        "Prepara il brodo: in un pentolino metti 800 ml d'acqua e il dado, portalo a bollore a fuoco medio e poi tienilo a fuoco bassissimo, caldo, per tutta la ricetta.",
+        "Taglia la cipolla a pezzetti molto piccoli. In una pentola larga e bassa scalda 2 cucchiai d'olio a fuoco medio-basso e cuoci la cipolla 5 minuti mescolando: deve diventare trasparente, non scura.",
+        "Aggiungi il riso nella pentola e 'tostalo' (cioè scaldalo nell'olio senza liquido, a fuoco medio-basso) per 2 minuti mescolando sempre: i chicchi diventano lucidi e traslucidi ai bordi.",
+        "Versa nella pentola un mestolo di brodo caldo e mescola. Quando il liquido è stato assorbito, aggiungi un altro mestolo. Continua così a fuoco medio, mescolando spesso, per circa 8 minuti.",
+        "Aggiungi nella pentola i piselli ancora congelati e prosegui a fuoco medio con il brodo, un mestolo alla volta, per altri 8-10 minuti, finché il riso è tenero ma ancora al dente (assaggia un chicco). Se finisci il brodo usa acqua calda.",
+        "Spegni il fuoco, aggiungi nella pentola il burro e un po' di pepe, copri con il coperchio e lascia riposare 2 minuti. Poi mescola con energia 30 secondi: si chiama 'mantecare' e rende il risotto cremoso. Deve essere morbido e 'all'onda': se è asciutto, aggiungi un mestolo di brodo.",
+        "Assaggia, regola di sale e servi subito, perché riposando si asciuga."
+      ],
+      "forma": "ciotola",
+      "colori": [
+        "#f0e2b0",
+        "#7aa84f",
+        "#e6c76a",
+        "#c9d8a0"
+      ]
+    },
+    "cremalenticchie": {
+      "nome": "Crema di lenticchie rosse e carote con crostini",
+      "tipo": "vegano",
+      "tempo": "30 min",
+      "porzioni": "2 porzioni",
+      "portabile": false,
+      "ingredienti": [
+        "150 g di lenticchie rosse decorticate (dalla dispensa)",
+        "2 carote",
+        "1 cipolla",
+        "1 costa di sedano",
+        "1 cucchiaino di cumino",
+        "Circa 800 ml di brodo vegetale (acqua con il dado)",
+        "2 fette di pane casereccio",
+        "Olio, sale, pepe"
+      ],
+      "passi": [
+        "Sciacqua le lenticchie in un colino sotto l'acqua fredda per 1 minuto, finché l'acqua è quasi limpida. Taglia carote, cipolla e sedano a pezzetti di circa 1 cm: tanto verrà frullato. Tieni le verdure in una ciotola vicino al fuoco.",
+        "In una pentola scalda 3 cucchiai d'olio a fuoco medio, aggiungi cipolla, carote e sedano e cuocili 6 minuti mescolando ogni tanto: devono ammorbidirsi, non dorare.",
+        "Nella pentola, a fuoco medio, aggiungi il cumino e mescola 30 secondi finché profuma. Aggiungi le lenticchie e versa 800 ml di brodo caldo.",
+        "Porta la pentola a bollore, poi abbassa a fuoco medio-basso e cuoci con il coperchio un po' aperto per 15 minuti, mescolando ogni tanto: le lenticchie diventano una poltiglia morbida e le carote si schiacciano con la forchetta.",
+        "Frulla tutto con il frullatore a immersione direttamente nella pentola (tienila lontana dal fuoco) finché è liscia. Se è troppo densa aggiungi acqua calda un po' alla volta; se è troppo liquida cuoci altri 3 minuti scoperta, a fuoco medio. Regola di sale e pepe.",
+        "Mentre cuoce, taglia il pane a cubetti di 2 cm e tostalo in una padella antiaderente con 1 cucchiaio d'olio a fuoco medio per 4-5 minuti, girandolo spesso, finché sono dorati e croccanti.",
+        "Servi la crema nelle ciotole con i crostini sopra e un filo d'olio a crudo."
+      ],
+      "forma": "ciotola",
+      "colori": [
+        "#e08a3a",
+        "#d9602e",
+        "#f2c27a",
+        "#c9a066"
+      ]
+    }
   },
-  {
-   "giorno": "Martedì",
-   "pranzo": {
-    "id": "pastaceci",
-    "nota": "Avanzi di lunedì"
-   },
-   "cena": {
-    "id": "currylenticchiespinaci"
-   }
-  },
-  {
-   "giorno": "Mercoledì",
-   "pranzo": {
-    "id": "wrap"
-   },
-   "cena": {
-    "id": "risotto"
-   }
-  },
-  {
-   "giorno": "Giovedì",
-   "pranzo": {
-    "id": "farro",
-    "nota": "Il farro si può cuocere la sera prima"
-   },
-   "cena": {
-    "id": "chili"
-   }
-  },
-  {
-   "giorno": "Venerdì",
-   "pranzo": {
-    "id": "insalatariso"
-   },
-   "cena": {
-    "id": "tegliaverdure"
-   }
-  },
-  {
-   "giorno": "Sabato",
-   "pranzo": {
-    "id": "pastazucchine"
-   },
-   "cena": {
-    "id": "burger"
-   }
-  },
-  {
-   "giorno": "Domenica",
-   "pranzo": {
-    "id": "gnocchi"
-   },
-   "cena": {
-    "id": "vellutata"
-   }
-  }
- ],
- "ricette": {
-  "burger": {
-   "ingredienti": [
-    "2 confezioni di burger vegetali (4 burger)",
-    "8 fette di pane in cassetta (quello che avete in casa, al posto dei panini per hamburger)",
-    "800 g di patate",
-    "Pomodorini e insalata",
-    "Olio, sale, paprika"
-   ],
-   "nome": "Burger vegetali con patate al forno",
-   "passi": [
-    "Accendi il forno a 210 °C, modalità ventilata se ce l'hai, e lascialo scaldare mentre prepari le patate.",
-    "Lava le patate (la buccia puoi lasciarla) e tagliale a spicchi spessi circa 1 cm.",
-    "Mettile in una teglia coperta con carta forno, aggiungi 2 cucchiai d'olio, sale e 1 cucchiaino di paprika e mescolale con le mani, così si condiscono bene. Allargale in un solo strato, senza sovrapporle.",
-    "Inforna per 30–35 minuti. A metà tempo girale con una paletta. Sono pronte quando sono dorate fuori e una forchetta entra facilmente.",
-    "Negli ultimi 10 minuti scalda una padella antiaderente a fuoco medio con 1 cucchiaio d'olio e cuoci i burger 4–5 minuti per lato (controlla comunque i tempi sulla confezione), finché sono ben dorati.",
-    "Tosta 8 fette di pane in cassetta in una padella antiaderente asciutta a fuoco medio, 1-2 minuti per lato, finché sono dorate e croccanti (oppure nel tostapane). Se preferisci, puoi anche mangiare i burger nel piatto senza pane.",
-    "Componi: una fetta di pane, insalata, burger, pomodorini a fette e l'altra fetta di pane. Servi con le patate. Scegli burger senza formaggio: controlla l'etichetta."
-   ],
-   "portabile": false,
-   "porzioni": "2 porzioni",
-   "tempo": "40 min",
-   "tipo": "vegano",
-   "forma": "burger",
-   "colori": []
-  },
-  "chili": {
-   "ingredienti": [
-    "½ cipolla",
-    "½ peperone",
-    "1 carota",
-    "1 lattina di fagioli rossi",
-    "½ lattina di mais",
-    "1 lattina di pomodori pelati",
-    "½ cucchiaino di cumino, ½ di paprika",
-    "150 g di riso basmati",
-    "Olio, sale"
-   ],
-   "nome": "Chili sin carne con riso",
-   "passi": [
-    "Trita finemente la cipolla e taglia carota e peperone a cubetti piccoli (circa 1 cm).",
-    "Metti 2 cucchiai d'olio in una padella larga o in una pentola, a fuoco medio. Aggiungi le verdure e cuocile per 8 minuti, mescolando ogni tanto: devono diventare morbide, non bruciacchiate. Se attaccano, aggiungi 2 cucchiai d'acqua.",
-    "Aggiungi cumino e paprika e mescola per 1 minuto, così le spezie sprigionano il profumo.",
-    "Versa i pelati e schiacciali con il cucchiaio. Scola e sciacqua sotto l'acqua fagioli e mais e uniscili. Aggiungi un pizzico di sale.",
-    "Abbassa il fuoco al minimo, metti il coperchio lasciando una fessura e cuoci 20 minuti, mescolando ogni 5 minuti. Se si asciuga troppo, aggiungi mezzo bicchiere d'acqua.",
-    "Intanto porta a bollore una pentola con circa 1,5 litri d'acqua, sala e cuoci il riso per il tempo scritto sulla confezione (di solito 10–12 minuti). Scolalo.",
-    "Servi il riso nel piatto con il chili sopra."
-   ],
-   "portabile": false,
-   "porzioni": "2 porzioni",
-   "tempo": "35 min",
-   "tipo": "vegano",
-   "forma": "ciotola",
-   "colori": [
-    "#a8321f",
-    "#6b1f14",
-    "#f2c230",
-    "#e2683a"
-   ]
-  },
-  "farro": {
-   "ingredienti": [
-    "200 g di farro perlato",
-    "125 g di mozzarelline (ciliegine)",
-    "250 g di pomodorini",
-    "1 cetriolo",
-    "1 lattina di ceci",
-    "1 limone, olio, sale, origano"
-   ],
-   "nome": "Insalata di farro, mozzarelline e pomodorini",
-   "passi": [
-    "Porta a bollore una pentola con circa 1,5 litri d'acqua e sala.",
-    "Sciacqua il farro in un colino, buttalo nell'acqua che bolle e cuocilo a fuoco medio per circa 20 minuti (controlla la confezione). Assaggialo: deve essere morbido ma ancora un po' sodo.",
-    "Scolalo e passalo sotto l'acqua fredda per raffreddarlo, poi lascialo sgocciolare bene.",
-    "Intanto taglia i pomodorini a metà, il cetriolo a cubetti e le mozzarelline a metà. Scola e sciacqua i ceci.",
-    "In una ciotola grande unisci farro, verdure, mozzarelline e ceci.",
-    "Condisci con 3 cucchiai d'olio, il succo di mezzo limone, sale e origano. Mescola e assaggia: aggiungi limone o sale se serve."
-   ],
-   "portabile": false,
-   "porzioni": "2 porzioni",
-   "tempo": "30 min",
-   "tipo": "vegetariano",
-   "forma": "ciotola",
-   "colori": [
-    "#c8a46a",
-    "#ffffff",
-    "#e2483b",
-    "#7fb347"
-   ]
-  },
-  "frittata": {
-   "ingredienti": [
-    "4 uova",
-    "250 g di patate",
-    "200 g di spinaci surgelati",
-    "¼ di cipolla",
-    "Olio, sale, pepe, un pizzico di noce moscata (facoltativa)"
-   ],
-   "nome": "Frittata in padella con patate e spinaci",
-   "passi": [
-    "Sbuccia le patate e tagliale a cubetti piccoli (circa 1 cm), così cuociono in fretta. Trita il pezzo di cipolla.",
-    "Usa una padella antiaderente da circa 24–26 cm con coperchio. Metti 2 cucchiai d'olio a fuoco medio, aggiungi patate e cipolla, sala e mescola.",
-    "Copri e cuoci 10 minuti, mescolando ogni 2–3 minuti. Se attaccano, aggiungi 2 cucchiai d'acqua. Sono pronte quando una forchetta le schiaccia.",
-    "Aggiungi gli spinaci surgelati (non serve scongelarli) e cuoci 5 minuti senza coperchio, finché l'acqua che rilasciano evapora.",
-    "In una ciotola sbatti le uova con una forchetta, aggiungendo un pizzico di sale, pepe e, se ti piace, la noce moscata.",
-    "Abbassa a fuoco basso, allarga bene le verdure nella padella e versa sopra le uova. Copri e cuoci 6 minuti senza toccare: la frittata è pronta da girare quando sopra è quasi rappresa.",
-    "Per girarla, appoggia il coperchio sopra la padella, capovolgi tenendolo fermo con la mano, poi fai scivolare la frittata di nuovo in padella. Cuoci altri 2 minuti e servi."
-   ],
-   "portabile": false,
-   "porzioni": "2 porzioni",
-   "tempo": "25 min",
-   "tipo": "vegetariano",
-   "forma": "frittata",
-   "colori": [
-    "#f2c94c",
-    "#3f7d3a",
-    "#e8d3a0",
-    "#d99a2b"
-   ]
-  },
-  "pastaceci": {
-   "ingredienti": [
-    "2 lattine di ceci",
-    "300 g di penne (al posto dei ditalini, che non sono stati comprati)",
-    "200 g di passata di pomodoro",
-    "1 carota",
-    "½ cipolla",
-    "1 spicchio d'aglio",
-    "Rosmarino secco, olio, sale"
-   ],
-   "nome": "Pasta e ceci",
-   "passi": [
-    "Trita finemente carota, cipolla e aglio.",
-    "In una pentola capiente metti 3 cucchiai d'olio a fuoco medio e cuoci le verdure tritate per 5 minuti, mescolando: devono ammorbidirsi, non dorarsi.",
-    "Aggiungi i ceci scolati e sciacquati, la passata, un pizzico di rosmarino, 1 litro d'acqua e un cucchiaino di sale. Quando bolle, abbassa a fuoco medio-basso e cuoci 10 minuti.",
-    "Prendi con un mestolo circa un terzo dei ceci con un po' del loro brodo, frullali con il frullatore a immersione in un bicchiere alto e rimettili in pentola: così diventa cremosa.",
-    "Spezza le penne in 2-3 pezzi con le mani dentro un sacchetto o un canovaccio, così diventano corte come i ditalini. Riporta la pentola a bollore a fuoco medio e butta la pasta direttamente dentro. Cuocila per il tempo della confezione (di solito 10-11 minuti), mescolando spesso con il cucchiaio di legno perché tende ad attaccare al fondo. Se diventa troppo densa, aggiungi un mestolo d'acqua calda.",
-    "Spegni, assaggia, regola di sale e lascia riposare 5 minuti. Servi con un filo d'olio a crudo.",
-    "Metà va mangiata subito; l'altra metà mettila in frigo appena tiepida. Per scaldarla aggiungi un goccio d'acqua e scaldala in pentolino a fuoco basso, mescolando."
-   ],
-   "portabile": false,
-   "porzioni": "4 porzioni (doppia dose)",
-   "tempo": "35 min",
-   "tipo": "vegano",
-   "forma": "ciotola",
-   "colori": [
-    "#e6b062",
-    "#f0d49a",
-    "#c9772f",
-    "#7a9e4d"
-   ]
-  },
-  "risotto": {
-   "ingredienti": [
-    "180 g di riso Carnaroli",
-    "500 g di zucca",
-    "½ cipolla",
-    "1 litro di brodo vegetale",
-    "Rosmarino secco, olio, sale, pepe"
-   ],
-   "nome": "Risotto alla zucca e rosmarino",
-   "passi": [
-    "Prepara il brodo: in un pentolino porta a bollore 1 litro d'acqua con il dado vegetale, poi tienilo a fuoco minimo così resta caldo.",
-    "Togli la buccia alla zucca con un coltello e tagliala a cubetti di circa 1–2 cm. Trita la cipolla.",
-    "In una pentola larga metti 3 cucchiai d'olio e la cipolla, a fuoco medio. Dopo 2–3 minuti, quando la cipolla è trasparente, aggiungi la zucca.",
-    "Cuoci la zucca 10 minuti mescolando ogni tanto: non deve friggere, deve ammorbidirsi piano. Se attacca, aggiungi un mestolino di brodo e copri per qualche minuto. È pronta quando una forchetta la schiaccia facilmente.",
-    "Aggiungi il riso e mescolalo per 2 minuti con la zucca: è la tostatura, il riso deve diventare lucido e caldo.",
-    "Versa un mestolo di brodo caldo e mescola. Quando il riso l'ha quasi assorbito, aggiungine un altro. Continua così per circa 17 minuti, mescolando spesso, con un pizzico di rosmarino. Il risotto deve restare sempre umido, mai asciutto.",
-    "Assaggia: il riso deve essere morbido ma con il cuore appena al dente. Spegni il fuoco, schiaccia un po' di zucca nel riso con il cucchiaio, aggiungi un filo d'olio crudo, pepe e sale se serve. Mescola forte per 1 minuto: diventa cremoso anche senza formaggio."
-   ],
-   "portabile": false,
-   "porzioni": "2 porzioni",
-   "tempo": "40 min",
-   "tipo": "vegano",
-   "forma": "ciotola",
-   "colori": [
-    "#f0b15a",
-    "#fbe7c0",
-    "#e07b2a",
-    "#7a9e4d"
-   ]
-  },
-  "vellutata": {
-   "ingredienti": [
-    "500 g di zucca",
-    "2 patate",
-    "1 carota",
-    "½ cipolla",
-    "Dado o brodo vegetale (quello che avete in casa)",
-    "Pane casereccio",
-    "1 confezione di hummus (200 g)",
-    "Olio, sale, pepe"
-   ],
-   "nome": "Vellutata di zucca con crostoni e hummus",
-   "passi": [
-    "Sbuccia zucca, patate e carota e tagliale a pezzi di circa 3 cm; taglia la cipolla in quattro.",
-    "Metti tutto in una pentola, aggiungi 2 cucchiai d'olio e mescola a fuoco medio per 3 minuti: le verdure si insaporiscono.",
-    "Aggiungi acqua calda quanto basta a coprire appena le verdure e mezzo dado vegetale sbriciolato (o il brodo vegetale al posto dell'acqua). Non aggiungere sale per ora: il dado è già salato.",
-    "Porta a bollore a fuoco alto, poi abbassa a fuoco medio-basso, metti il coperchio e cuoci 20 minuti, finché una forchetta entra nelle verdure senza fatica.",
-    "Spegni e togli con un mestolo circa metà del liquido (tienilo in una tazza). Frulla con il frullatore a immersione, tenendolo ben dentro la pentola per non schizzare, finché è liscia: le due patate la rendono cremosa anche senza bevanda al cocco. Se è troppo densa, aggiungi poco alla volta il liquido tenuto da parte.",
-    "Assaggia e aggiungi sale e pepe se serve.",
-    "Taglia il pane a fette e tostalo in una padella asciutta a fuoco medio, 2 minuti per lato, oppure 5 minuti in forno a 200 °C. Spalmaci sopra l'hummus.",
-    "Servi la vellutata con un filo d'olio crudo e i crostoni a parte."
-   ],
-   "portabile": false,
-   "porzioni": "2 porzioni",
-   "tempo": "35 min",
-   "tipo": "vegano",
-   "forma": "ciotola",
-   "colori": [
-    "#ef8a2c",
-    "#f7b15c",
-    "#fff1d6",
-    "#5c8f3a"
-   ]
-  },
-  "wrap": {
-   "ingredienti": [
-    "4 piadine o tortillas",
-    "1 confezione di hummus (200 g)",
-    "1 zucchina",
-    "½ melanzana",
-    "1 peperone",
-    "1 lattina di ceci, scolati",
-    "Insalata, olio, sale"
-   ],
-   "nome": "Wrap con hummus e verdure grigliate",
-   "passi": [
-    "Lava zucchina, melanzana e peperone. Taglia zucchina e melanzana a fette sottili per il lungo (circa 3–4 mm). Togli semi e parti bianche al peperone e taglialo a strisce.",
-    "Scalda una padella antiaderente o una bistecchiera a fuoco medio-alto, senza olio, per 2 minuti.",
-    "Cuoci le verdure poche alla volta, in un solo strato: 3–4 minuti per lato, finché hanno le strisce dorate e sono morbide. Il peperone ci mette un paio di minuti in più.",
-    "Mettile in un piatto e condiscile con un filo d'olio e un pizzico di sale.",
-    "Scola e sciacqua i ceci. Scalda le piadine nella stessa padella, 30 secondi per lato.",
-    "Spalma l'hummus su ogni piadina, aggiungi verdure, ceci e insalata in una striscia al centro, ripiega i lati e arrotola."
-   ],
-   "portabile": false,
-   "porzioni": "2 porzioni",
-   "tempo": "20 min",
-   "tipo": "vegano",
-   "forma": "wrap",
-   "colori": [
-    "#f1d9a6",
-    "#7fb347",
-    "#d9432a",
-    "#f3e7c9"
-   ]
-  },
-  "insalatariso": {
-   "nome": "Insalata di riso con piselli, mais e uova",
-   "tipo": "vegetariano",
-   "tempo": "25 min",
-   "porzioni": "2 porzioni",
-   "portabile": false,
-   "ingredienti": [
-    "160 g di riso basmati",
-    "150 g di piselli surgelati",
-    "½ lattina di mais",
-    "2 uova",
-    "½ peperone (il resto di quello del chili)",
-    "100 g di pomodorini",
-    "½ limone, olio, sale"
-   ],
-   "passi": [
-    "Porta a bollore una pentola con circa 1,5 litri d'acqua salata e cuoci il riso per il tempo della confezione.",
-    "4 minuti prima della fine, butta i piselli surgelati nella stessa pentola con il riso.",
-    "Intanto, in un pentolino, metti le uova e coprile d'acqua fredda. Quando l'acqua bolle, conta 9 minuti, poi spostale in una ciotola di acqua fredda per 5 minuti e sbucciale.",
-    "Scola riso e piselli in un colino e passali sotto l'acqua fredda per fermare la cottura. Lasciali sgocciolare bene.",
-    "Taglia il peperone a cubetti, i pomodorini a metà e le uova a spicchi. Scola il mais.",
-    "In una ciotola grande unisci tutto e condisci con 3 cucchiai d'olio, il succo di mezzo limone e sale. Mescola delicatamente per non rompere le uova."
-   ],
-   "forma": "ciotola",
-   "colori": [
-    "#f3e3b0",
-    "#f2c230",
-    "#7fb347",
-    "#ffffff"
-   ]
-  },
-  "pastazucchine": {
-   "nome": "Pasta con zucchine, limone e mandorle",
-   "tipo": "vegano",
-   "tempo": "20 min",
-   "porzioni": "2 porzioni",
-   "portabile": false,
-   "ingredienti": [
-    "180 g di penne",
-    "2 zucchine",
-    "1 limone (scorza e succo)",
-    "1 spicchio d'aglio",
-    "30 g di anacardi (quelli che avete in casa, al posto delle mandorle; facoltativi)",
-    "Olio, sale, pepe"
-   ],
-   "passi": [
-    "Metti sul fuoco una pentola con circa 2 litri d'acqua per la pasta.",
-    "Lava le zucchine e tagliale a rondelle sottili. Schiaccia lo spicchio d'aglio con il palmo della mano (resta intero, così poi lo togli).",
-    "Trita grossolanamente gli anacardi con un coltello su un tagliere (pezzetti grandi come un chicco di riso). Tostali in una padella antiaderente asciutta a fuoco medio per 2-3 minuti, mescolando, finché sono dorati e profumano: attenzione, bruciano in fretta. Mettili da parte in una ciotolina.",
-    "Nella stessa padella metti 2 cucchiai d'olio e l'aglio a fuoco medio. Dopo 1 minuto aggiungi le zucchine e un pizzico di sale e cuocile 8 minuti mescolando, finché sono morbide e un po' dorate. Togli l'aglio.",
-    "Quando l'acqua bolle, salala e cuoci la pasta per il tempo della confezione. Prima di scolarla, tieni da parte un mestolo dell'acqua di cottura.",
-    "Versa la pasta nella padella con le zucchine, aggiungi metà dell'acqua tenuta da parte, la scorza grattugiata del limone e un po' del suo succo. Mescola a fuoco vivo per 1 minuto: si forma un sughetto cremoso.",
-    "Servi con gli anacardi tostati sopra, un filo d'olio e pepe."
-   ],
-   "forma": "ciotola",
-   "colori": [
-    "#e9cf8f",
-    "#7fb347",
-    "#f6e27a",
-    "#5c8f3a"
-   ]
-  },
-  "gnocchi": {
-   "nome": "Gnocchi al pomodoro e mozzarella",
-   "tipo": "vegetariano",
-   "tempo": "20 min",
-   "porzioni": "2 porzioni",
-   "portabile": false,
-   "ingredienti": [
-    "500 g di gnocchi di patate freschi",
-    "200 g di passata di pomodoro",
-    "1 mozzarella",
-    "½ cipolla",
-    "Origano, olio, sale"
-   ],
-   "passi": [
-    "Metti sul fuoco una pentola con circa 2 litri d'acqua per gli gnocchi.",
-    "Trita la cipolla. In una padella larga metti 2 cucchiai d'olio e la cipolla a fuoco medio e cuocila 4 minuti, finché è trasparente.",
-    "Aggiungi la passata e un pizzico di sale, abbassa a fuoco basso e cuoci 10 minuti con il coperchio, mescolando ogni tanto. Intanto taglia la mozzarella a cubetti e lasciala sgocciolare.",
-    "Quando l'acqua bolle, salala e butta gli gnocchi. Sono pronti quando salgono a galla, di solito dopo 1–2 minuti.",
-    "Prendili con una schiumarola o scolali e versali subito nella padella con il sugo.",
-    "A fuoco basso aggiungi mozzarella e origano e mescola delicatamente per 1 minuto, finché la mozzarella inizia a filare. Servi subito."
-   ],
-   "forma": "ciotola",
-   "colori": [
-    "#d9432a",
-    "#f7e7c4",
-    "#ffffff",
-    "#3f7d3a"
-   ]
-  },
-  "currylenticchiespinaci": {
-   "nome": "Curry di lenticchie rosse e spinaci",
-   "tipo": "vegano",
-   "tempo": "30 min",
-   "porzioni": "2 porzioni",
-   "portabile": false,
-   "ingredienti": [
-    "125 g di lenticchie rosse",
-    "1 lattina di pomodori pelati",
-    "100 g di spinacino fresco (quello che avete in casa; in alternativa 100 g di spinaci surgelati)",
-    "½ cipolla, 1 spicchio d'aglio",
-    "1 cucchiaino di curry in polvere",
-    "400 ml d'acqua",
-    "150 g di riso basmati",
-    "Olio, sale, limone"
-   ],
-   "passi": [
-    "Taglia la cipolla a pezzettini piccoli (circa mezzo centimetro) e trita lo spicchio d'aglio sbucciato. Metti le lenticchie in un colino e sciacquale sotto l'acqua corrente finché l'acqua esce chiara.",
-    "In una pentola media metti 2 cucchiai d'olio a fuoco medio e cuoci cipolla e aglio per 5 minuti, mescolando con un cucchiaio di legno: devono diventare morbidi e trasparenti, senza scurirsi. Se iniziano a dorare troppo, abbassa il fuoco e aggiungi un cucchiaio d'acqua.",
-    "Aggiungi il cucchiaino di curry e mescola per 1 minuto a fuoco medio: deve profumare, non bruciare.",
-    "Aggiungi le lenticchie, i pelati (schiacciali nella pentola con il dorso del cucchiaio), 400 ml d'acqua e un cucchiaino raso di sale. Mescola bene e alza a fuoco alto finché inizia a bollire.",
-    "Appena bolle, abbassa a fuoco basso e cuoci 18-20 minuti senza coperchio, mescolando ogni 2-3 minuti perché le lenticchie tendono ad attaccarsi al fondo. Sono pronte quando si sfaldano e il curry è denso come una crema: se si asciuga troppo e attacca, aggiungi mezzo bicchiere d'acqua; se è ancora acquoso, lascialo qualche minuto in più.",
-    "Intanto prepara il riso: in un'altra pentola porta a bollore circa 1,5 litri d'acqua, aggiungi un cucchiaino di sale e cuoci il riso per il tempo scritto sulla confezione (di solito 10-12 minuti). Scolalo con il colino.",
-    "Lava lo spinacino e, negli ultimi 2 minuti di cottura del curry, mettilo nella pentola e mescola: si affloscia in pochi secondi. (Se usi gli spinaci surgelati, mettili 5 minuti prima della fine.)",
-    "Spegni, assaggia e aggiungi un pizzico di sale se serve e qualche goccia di limone. Servi il curry sopra il riso."
-   ],
-   "forma": "ciotola",
-   "colori": [
-    "#e8a53a",
-    "#f6e7c8",
-    "#3f7d3a",
-    "#d9772a"
-   ]
-  },
-  "tegliaverdure": {
-   "nome": "Teglia di patate e verdure al pomodoro con mozzarella",
-   "tipo": "vegetariano",
-   "tempo": "40 min",
-   "porzioni": "2 porzioni",
-   "portabile": false,
-   "ingredienti": [
-    "400 g di patate",
-    "1 zucchina",
-    "½ melanzana",
-    "300 g di passata di pomodoro",
-    "2 mozzarelle",
-    "Origano, olio, sale"
-   ],
-   "passi": [
-    "Accendi il forno a 200 °C, modalità statica, e lascialo scaldare mentre tagli le verdure.",
-    "Sbuccia le patate e tagliale a fette sottili, circa 3 mm (più sono sottili, prima cuociono). Lava zucchina e melanzana, togli le estremità e tagliale a rondelle di circa 5 mm.",
-    "In una ciotola condisci la passata con 1 cucchiaio d'olio, un pizzico di sale e mezzo cucchiaino di origano.",
-    "Prendi una teglia da forno (circa 30 × 20 cm) e ungila con 1 cucchiaio d'olio. Stendi sul fondo 3 cucchiai di passata, poi le fette di patata sovrapposte di poco, poi zucchine e melanzana. Versa sopra il resto della passata distribuendola con il dorso del cucchiaio, aggiungi un pizzico di sale e un filo d'olio.",
-    "Copri la teglia con un foglio di carta alluminio (così le verdure cuociono al vapore e non si seccano) e inforna nel ripiano centrale per 20 minuti.",
-    "Intanto taglia le mozzarelle a cubetti e mettile in un colino, così perdono il latte e non annacquano la teglia.",
-    "Togli l'alluminio (attenzione al vapore caldo) e controlla le patate con una forchetta: devono entrare quasi senza fatica. Se sono ancora dure, rimetti in forno 5 minuti.",
-    "Distribuisci la mozzarella sopra e cuoci altri 8-10 minuti senza alluminio, finché è fusa e i bordi sono dorati. Lascia riposare 5 minuti prima di servire, così si taglia meglio."
-   ],
-   "forma": "pizza",
-   "colori": [
-    "#d94f30",
-    "#f4e9d8",
-    "#7fb347",
-    "#6a3d6e"
-   ]
-  }
- },
- "spesa": [
-  {
-   "id": "cipolle",
-   "nome": "Cipolle",
-   "qty": "rete da 1 kg",
-   "reparto": "Frutta e verdura",
-   "prezzo": 1.29
-  },
-  {
-   "id": "aglio",
-   "nome": "Aglio",
-   "qty": "1 retina",
-   "reparto": "Frutta e verdura",
-   "prezzo": 0.99
-  },
-  {
-   "id": "carote",
-   "nome": "Carote",
-   "qty": "1 kg",
-   "reparto": "Frutta e verdura",
-   "prezzo": 0.99
-  },
-  {
-   "id": "patate",
-   "nome": "Patate",
-   "qty": "2 kg",
-   "reparto": "Frutta e verdura",
-   "prezzo": 1.99
-  },
-  {
-   "id": "zucca",
-   "nome": "Zucca",
-   "qty": "circa 1 kg",
-   "reparto": "Frutta e verdura",
-   "prezzo": 1.49
-  },
-  {
-   "id": "peperoni",
-   "nome": "Peperoni",
-   "qty": "2 pezzi",
-   "reparto": "Frutta e verdura",
-   "prezzo": 1.79
-  },
-  {
-   "id": "zucchine",
-   "nome": "Zucchine",
-   "qty": "1 kg",
-   "reparto": "Frutta e verdura",
-   "prezzo": 2.49
-  },
-  {
-   "id": "melanzana",
-   "nome": "Melanzana",
-   "qty": "1 pezzo",
-   "reparto": "Frutta e verdura",
-   "prezzo": 0.89,
-   "casa": "melanzane"
-  },
-  {
-   "id": "pomodorini",
-   "nome": "Pomodorini",
-   "qty": "500 g",
-   "reparto": "Frutta e verdura",
-   "prezzo": 1.79,
-   "casa": "pomodorinipolilidl"
-  },
-  {
-   "id": "cetriolo",
-   "nome": "Cetriolo",
-   "qty": "1 pezzo",
-   "reparto": "Frutta e verdura",
-   "prezzo": 0.59
-  },
-  {
-   "id": "insalata",
-   "nome": "Insalata in busta",
-   "qty": "1 confezione",
-   "reparto": "Frutta e verdura",
-   "prezzo": 0.99
-  },
-  {
-   "id": "limoni",
-   "nome": "Limoni",
-   "qty": "1 retina",
-   "reparto": "Frutta e verdura",
-   "prezzo": 0.99,
-   "casa": "limone"
-  },
-  {
-   "id": "piadine",
-   "nome": "Piadine o tortillas",
-   "qty": "1 confezione",
-   "reparto": "Pane",
-   "prezzo": 1.29
-  },
-  {
-   "id": "pane",
-   "nome": "Pane casereccio",
-   "qty": "1 pezzo",
-   "reparto": "Pane",
-   "prezzo": 1.29
-  },
-  {
-   "id": "uova",
-   "nome": "Uova",
-   "qty": "6 pezzi",
-   "reparto": "Frigo",
-   "prezzo": 1.39
-  },
-  {
-   "id": "mozzarella",
-   "nome": "Mozzarella",
-   "qty": "3 × 125 g + 1 confezione di ciliegine da 125 g",
-   "reparto": "Frigo",
-   "prezzo": 3.16,
-   "casa": "mozzarellabiopoli"
-  },
-  {
-   "id": "hummus",
-   "nome": "Hummus",
-   "qty": "2 confezioni da 200 g",
-   "reparto": "Frigo",
-   "prezzo": 2.78
-  },
-  {
-   "id": "burger",
-   "nome": "Burger vegetali senza formaggio",
-   "qty": "2 confezioni",
-   "reparto": "Frigo",
-   "prezzo": 4.98,
-   "casa": "burgerperpaninolidl"
-  },
-  {
-   "id": "gnocchi",
-   "nome": "Gnocchi di patate freschi",
-   "qty": "500 g",
-   "reparto": "Frigo",
-   "prezzo": 1.29,
-   "casa": "gnocchilidl"
-  },
-  {
-   "id": "fagioli",
-   "nome": "Fagioli rossi in lattina",
-   "qty": "1 lattina",
-   "reparto": "Dispensa",
-   "prezzo": 0.59
-  },
-  {
-   "id": "mais",
-   "nome": "Mais in lattina",
-   "qty": "1 lattina",
-   "reparto": "Dispensa",
-   "prezzo": 0.69
-  },
-  {
-   "id": "ceci",
-   "nome": "Ceci in lattina",
-   "qty": "4 lattine",
-   "reparto": "Dispensa",
-   "prezzo": 2.36,
-   "casa": "cecipoli"
-  },
-  {
-   "id": "lenticchie",
-   "nome": "Lenticchie rosse decorticate",
-   "qty": "500 g",
-   "reparto": "Dispensa",
-   "prezzo": 1.49
-  },
-  {
-   "id": "pelati",
-   "nome": "Pomodori pelati",
-   "qty": "2 lattine",
-   "reparto": "Dispensa",
-   "prezzo": 1.18
-  },
-  {
-   "id": "passata",
-   "nome": "Passata di pomodoro",
-   "qty": "1 bottiglia da 700 g",
-   "reparto": "Dispensa",
-   "prezzo": 0.79
-  },
-  {
-   "id": "basmati",
-   "nome": "Riso basmati",
-   "qty": "1 kg",
-   "reparto": "Dispensa",
-   "prezzo": 1.99
-  },
-  {
-   "id": "carnaroli",
-   "nome": "Riso Carnaroli",
-   "qty": "1 kg",
-   "reparto": "Dispensa",
-   "prezzo": 2.19
-  },
-  {
-   "id": "penne",
-   "nome": "Penne",
-   "qty": "500 g",
-   "reparto": "Dispensa",
-   "prezzo": 0.69
-  },
-  {
-   "id": "farro",
-   "nome": "Farro perlato",
-   "qty": "400 g",
-   "reparto": "Dispensa",
-   "prezzo": 1.49
-  },
-  {
-   "id": "curry",
-   "nome": "Curry in polvere",
-   "qty": "1 barattolo",
-   "reparto": "Dispensa",
-   "prezzo": 0.99
-  },
-  {
-   "id": "spezie",
-   "nome": "Cumino e paprika",
-   "qty": "solo se mancano",
-   "reparto": "Dispensa",
-   "prezzo": 1.98
-  },
-  {
-   "id": "spinaci",
-   "nome": "Spinaci surgelati",
-   "qty": "1 confezione",
-   "reparto": "Surgelati",
-   "prezzo": 1.49,
-   "casa": "spinacisurgelati"
-  },
-  {
-   "id": "piselli",
-   "nome": "Piselli surgelati",
-   "qty": "450 g",
-   "reparto": "Surgelati",
-   "prezzo": 1.09
-  }
- ],
- "inCasa": [
-  "olio extravergine",
-  "sale e pepe",
-  "origano",
-  "rosmarino secco",
-  "dado o brodo vegetale"
- ],
- "dispensa": [],
- "avanzi": [
-  {
-   "nome": "Riso basmati",
-   "qty": "circa 540 g"
-  },
-  {
-   "nome": "Riso Carnaroli",
-   "qty": "circa 820 g"
-  },
-  {
-   "nome": "Lenticchie rosse",
-   "qty": "circa 375 g"
-  },
-  {
-   "nome": "Farro perlato",
-   "qty": "circa 200 g"
-  },
-  {
-   "nome": "Spinaci surgelati",
-   "qty": "circa 800 g"
-  },
-  {
-   "nome": "Piselli surgelati",
-   "qty": "circa 300 g"
-  },
-  {
-   "nome": "Curry in polvere",
-   "qty": "barattolo aperto"
-  },
-  {
-   "nome": "Cumino e paprika",
-   "qty": "barattoli aperti"
-  }
- ],
- "storico": [
-  {
-   "inizio": "2026-11-30",
-   "piatti": [
-    "Burger vegetali con patate al forno",
-    "Chili sin carne con riso",
-    "Curry di lenticchie rosse e spinaci",
-    "Frittata in padella con patate e spinaci",
-    "Gnocchi al pomodoro e mozzarella",
-    "Insalata di farro, mozzarelline e pomodorini",
-    "Insalata di riso con piselli, mais e uova",
-    "Pasta con zucchine, limone e mandorle",
-    "Pasta e ceci",
-    "Risotto alla zucca e rosmarino",
-    "Teglia di patate e verdure al pomodoro con mozzarella",
-    "Vellutata di zucca con crostoni e hummus",
-    "Wrap con hummus e verdure grigliate"
-   ]
-  }
- ]
+  "spesa": [
+    {
+      "id": "broccoli",
+      "nome": "Broccoli",
+      "qty": "1 broccolo (circa 400 g)",
+      "reparto": "Frutta e verdura",
+      "prezzo": 0.99
+    },
+    {
+      "id": "seitanlidl",
+      "nome": "Seitan (Lidl)",
+      "qty": "1 confezione (circa 250 g)",
+      "reparto": "Frigo",
+      "prezzo": 2.49
+    },
+    {
+      "id": "pastaperpizza",
+      "nome": "Pasta per pizza (base rettangolare)",
+      "qty": "1 base",
+      "reparto": "Frigo",
+      "prezzo": 1.49
+    },
+    {
+      "id": "passata",
+      "nome": "Passata di pomodoro",
+      "qty": "1 bottiglia da 700 g",
+      "reparto": "Dispensa",
+      "prezzo": 0.89
+    }
+  ],
+  "inCasa": [
+    "olio extravergine",
+    "sale e pepe",
+    "origano",
+    "rosmarino secco",
+    "dado o brodo vegetale"
+  ],
+  "dispensa": [
+    {
+      "nome": "Riso basmati",
+      "qty": "circa 540 g"
+    },
+    {
+      "nome": "Riso Carnaroli",
+      "qty": "circa 820 g"
+    },
+    {
+      "nome": "Lenticchie rosse",
+      "qty": "circa 375 g"
+    },
+    {
+      "nome": "Farro perlato",
+      "qty": "circa 200 g"
+    },
+    {
+      "nome": "Spinaci surgelati",
+      "qty": "circa 800 g"
+    },
+    {
+      "nome": "Piselli surgelati",
+      "qty": "circa 300 g"
+    },
+    {
+      "nome": "Curry in polvere",
+      "qty": "barattolo aperto"
+    },
+    {
+      "nome": "Cumino e paprika",
+      "qty": "barattoli aperti"
+    }
+  ],
+  "avanzi": [
+    {
+      "nome": "Riso basmati",
+      "qty": "circa 220 g"
+    },
+    {
+      "nome": "Riso Carnaroli",
+      "qty": "circa 660 g"
+    },
+    {
+      "nome": "Lenticchie rosse",
+      "qty": "circa 225 g"
+    },
+    {
+      "nome": "Spinaci surgelati",
+      "qty": "circa 550 g"
+    },
+    {
+      "nome": "Piselli surgelati",
+      "qty": "circa 50 g"
+    },
+    {
+      "nome": "Curry in polvere",
+      "qty": "barattolo aperto"
+    },
+    {
+      "nome": "Cumino e paprika",
+      "qty": "barattoli aperti"
+    }
+  ],
+  "storico": [
+    {
+      "inizio": "2026-11-30",
+      "piatti": [
+        "Burger vegetali con patate al forno",
+        "Chili sin carne con riso",
+        "Curry di lenticchie rosse e spinaci",
+        "Frittata in padella con patate e spinaci",
+        "Gnocchi al pomodoro e mozzarella",
+        "Insalata di farro, mozzarelline e pomodorini",
+        "Insalata di riso con piselli, mais e uova",
+        "Pasta con zucchine, limone e mandorle",
+        "Pasta e ceci",
+        "Risotto alla zucca e rosmarino",
+        "Teglia di patate e verdure al pomodoro con mozzarella",
+        "Vellutata di zucca con crostoni e hummus",
+        "Wrap con hummus e verdure grigliate"
+      ]
+    },
+    {
+      "inizio": "2026-12-07",
+      "piatti": [
+        "Ceci e spinaci al cumino con riso basmati",
+        "Cotolette vegetali con patate dolci al forno e insalata",
+        "Crema di lenticchie rosse e carote con crostini",
+        "Minestra di farro e verdure (doppia dose)",
+        "Orzotto con zucchine e piselli",
+        "Pasta integrale con broccoli e anacardi",
+        "Pasta integrale con crema di avocado e pomodorini",
+        "Pizza rettangolare con melanzana e mozzarella",
+        "Risotto ai piselli",
+        "Seitan alla pizzaiola con peperoni e patate",
+        "Spätzle saltati con spinacino e anacardi",
+        "Tofu al curry con zucchine e riso basmati",
+        "Uova al pomodoro con peperone e pane"
+      ]
+    }
+  ]
 }
