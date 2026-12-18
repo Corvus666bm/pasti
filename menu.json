@@ -1,7 +1,7 @@
 {
   "titolo": "14 – 20 dicembre",
   "inizio": "2026-12-14",
-  "nota": "Un solo pranzo a doppia dose: la quinoa di venerdì (4 porzioni); l'altra metà sabato a pranzo (o venerdì sera). Dalla dispensa usate riso basmati e Carnaroli, lenticchie rosse (le finite), spinaci e piselli surgelati (finiti), cumino e paprika; da casa piadine, ceci, pasta integrale, anacardi, burro, latte d'avena, pane in cassetta, salsa di soia, limone e farina. Controllate prima di uscire: nell'app risultano in casa verdure, uova, mozzarella, tofu, burger e gnocchi, ma in buona parte potrebbero essere finiti la settimana scorsa. Per questo sono nella spesa ma non compaiono nella lista: quello che manca segnatelo come «Manca» in «In casa» e tornerà da comprare. Offerte valide solo fino a mercoledì 16: fate la spesa lunedì o martedì (prezzi presi da siti di volantini, da verificare in negozio).",
+  "nota": "Aggiornato il 18 dicembre: tolti dalla spesa mozzarella, pomodorini e patate dolci, già in casa (nessun pasto cambiato). Un solo pranzo a doppia dose: la quinoa di venerdì (4 porzioni); l'altra metà sabato a pranzo (o venerdì sera). Dalla dispensa usate riso basmati e Carnaroli, lenticchie rosse (le finite), spinaci e piselli surgelati (finiti), cumino e paprika; da casa piadine, ceci, pasta integrale, anacardi, burro, latte d'avena, pane in cassetta, salsa di soia, limone e farina. Controllate prima di uscire: nell'app risultano in casa verdure, uova, mozzarella, tofu, burger e gnocchi, ma in buona parte potrebbero essere finiti la settimana scorsa. Per questo sono nella spesa ma non compaiono nella lista: quello che manca segnatelo come «Manca» in «In casa» e tornerà da comprare. Offerte valide solo fino a mercoledì 16: fate la spesa lunedì o martedì (prezzi presi da siti di volantini, da verificare in negozio).",
   "offerte": [
     {
       "nome": "Broccoli bio 500 g",
@@ -526,13 +526,6 @@
       "prezzo": 1.79
     },
     {
-      "id": "pomodorinipolilidl",
-      "nome": "Pomodorini (Poli/Lidl)",
-      "qty": "1 vaschetta da 500 g",
-      "reparto": "Frutta e verdura",
-      "prezzo": 1.49
-    },
-    {
       "id": "peperoni",
       "nome": "Peperoni",
       "qty": "2",
@@ -559,13 +552,6 @@
       "qty": "1 rete da 1,5 kg",
       "reparto": "Frutta e verdura",
       "prezzo": 1.99
-    },
-    {
-      "id": "patatedolci",
-      "nome": "Patate dolci",
-      "qty": "2 (circa 500 g)",
-      "reparto": "Frutta e verdura",
-      "prezzo": 1.49
     },
     {
       "id": "carote",
@@ -622,13 +608,6 @@
       "qty": "1 confezione da 6",
       "reparto": "Frigo",
       "prezzo": 1.79
-    },
-    {
-      "id": "mozzarellabiopoli",
-      "nome": "Mozzarella bio (Poli)",
-      "qty": "1 (125 g)",
-      "reparto": "Frigo",
-      "prezzo": 1.29
     },
     {
       "id": "basepertortasalata",
